@@ -1,0 +1,86 @@
+{
+  "schema": "lithosphere.earthscope.stations.v1",
+  "generatedAt": "2026-07-28T01:42:31.000Z",
+  "metadata": {
+    "classification": "observational",
+    "title": "EarthScope FDSN station metadata snapshot",
+    "version": "FDSN Station snapshot 2026-07-28",
+    "sourceUrl": "https://service.earthscope.org/fdsnws/station/1/query",
+    "citation": "EarthScope Consortium, NSF SAGE Facility, FDSN Station Web Service.",
+    "crs": "Geographic longitude/latitude as delivered by FDSN Station metadata",
+    "positionalPrecision": "Coordinate digits are retained from StationXML-derived text; no universal survey accuracy is inferred.",
+    "sourceResolution": "Station-level coordinates and elevation, one active epoch retained per selected station.",
+    "interpretiveUncertainty": "Station coordinates are observational metadata; site-specific survey uncertainty is not provided in this response.",
+    "processing": [
+      "Only explicitly selected IU stations are requested.",
+      "The active epoch is preferred; otherwise the latest available epoch is retained.",
+      "No coordinate jitter or reprojection is applied before spherical rendering.",
+      "Raw FDSN text response cached as earthscope-iu-stations-2026-07-28.txt for reproducible offline builds."
+    ],
+    "accessedAt": "2026-07-28",
+    "license": "EarthScope data-service terms and network metadata attribution apply.",
+    "sourceSha256": "462234a75f49a274cffef425172e500060042f4d51ee5189e75d265d8955a06a"
+  },
+  "stations": [
+    {
+      "network": "IU",
+      "id": "ANMO",
+      "name": "Albuquerque, New Mexico, USA",
+      "latitude": 34.94591,
+      "longitude": -106.4572,
+      "elevationM": 1820,
+      "startTime": "2002-11-19T21:07:00.0000",
+      "endTime": null
+    },
+    {
+      "network": "IU",
+      "id": "PAYG",
+      "name": "Puerto Ayora, Galapagos Islands",
+      "latitude": -0.6742,
+      "longitude": -90.2861,
+      "elevationM": 270,
+      "startTime": "1998-06-19T00:00:00.0000",
+      "endTime": null
+    },
+    {
+      "network": "IU",
+      "id": "KIP",
+      "name": "Kipapa, Hawaii, USA",
+      "latitude": 21.42,
+      "longitude": -158.0112,
+      "elevationM": 110,
+      "startTime": "1988-08-15T00:00:00.0000",
+      "endTime": null
+    },
+    {
+      "network": "IU",
+      "id": "MAJO",
+      "name": "Matsushiro, Japan",
+      "latitude": 36.54567,
+      "longitude": 138.20406,
+      "elevationM": 405,
+      "startTime": "1990-08-18T00:00:00.0000",
+      "endTime": null
+    },
+    {
+      "network": "IU",
+      "id": "NWAO",
+      "name": "Narrogin, Australia",
+      "latitude": -32.9277,
+      "longitude": 117.239,
+      "elevationM": 380,
+      "startTime": "1991-11-25T00:00:00.0000",
+      "endTime": null
+    },
+    {
+      "network": "IU",
+      "id": "KONO",
+      "name": "Kongsberg, Norway",
+      "latitude": 59.6521,
+      "longitude": 9.5946,
+      "elevationM": 558,
+      "startTime": "2022-10-31T10:00:00.0000",
+      "endTime": null
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+node_modules
+dist
+.DS_Store
+coverage
+test-results
+playwright-report
+screenshots/*.tmp.png
+*.log
+artifacts/
+screenshots/
+docs/concepts/
+.idea/
+.vscode/

@@ -1,0 +1,86 @@
+{
+  "schema": "lithosphere.synthetic.volume.v1",
+  "seed": "lithosphere-volume-v1",
+  "generatedAt": "2026-07-28T01:42:31.000Z",
+  "field": "temperature anomaly",
+  "units": {
+    "longitude": "degrees",
+    "latitude": "degrees",
+    "depth": "km",
+    "value": "C anomaly"
+  },
+  "resolution": [
+    28,
+    14,
+    28
+  ],
+  "bounds": {
+    "longitude": [
+      -180,
+      180
+    ],
+    "latitude": [
+      -70,
+      70
+    ],
+    "depthKm": [
+      20,
+      2870
+    ]
+  },
+  "binary": "volume-temperature.bin",
+  "anomalies": [
+    {
+      "id": "plume-andes",
+      "longitude": -71,
+      "latitude": -22,
+      "depthKm": 180,
+      "radiusKm": 420,
+      "deltaC": 240
+    },
+    {
+      "id": "ridge-iceland",
+      "longitude": -20,
+      "latitude": 64,
+      "depthKm": 95,
+      "radiusKm": 360,
+      "deltaC": 190
+    },
+    {
+      "id": "kermadec-slab-cool",
+      "longitude": -178,
+      "latitude": -29,
+      "depthKm": 360,
+      "radiusKm": 520,
+      "deltaC": -160
+    },
+    {
+      "id": "african-superplume",
+      "longitude": 28,
+      "latitude": -16,
+      "depthKm": 1450,
+      "radiusKm": 900,
+      "deltaC": 310
+    }
+  ],
+  "transferFunctions": [
+    {
+      "id": "magma",
+      "label": "Magma +220 C",
+      "thresholdC": 120,
+      "color": "#FF6B35"
+    },
+    {
+      "id": "cool-slab",
+      "label": "Cool slab -110 C",
+      "thresholdC": -80,
+      "color": "#55E6E0"
+    },
+    {
+      "id": "deep-plume",
+      "label": "Deep plume +300 C",
+      "thresholdC": 210,
+      "color": "#B8F26D"
+    }
+  ]
+}

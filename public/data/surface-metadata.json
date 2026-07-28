@@ -1,0 +1,25 @@
+{
+  "schema": "lithosphere.surface.provenance.v1",
+  "generatedAt": "2026-07-28T01:42:31.000Z",
+  "baseColor": {
+    "classification": "observational-composite",
+    "title": "NASA Blue Marble / Blue Marble Next Generation",
+    "runtimeResolution": "5400 x 2700 px in balanced and high modes",
+    "nominalPixelSpacing": "Approximately 7.4 km per pixel at the equator; lower toward the poles in equirectangular mapping.",
+    "purpose": "Visual context only; not sampled as analytical terrain.",
+    "sourceUrl": "https://visibleearth.nasa.gov/collection/1484/blue-marble"
+  },
+  "relief": {
+    "classification": "derived-visualization",
+    "title": "GEBCO_2024 Grid shaded relief via official WMS",
+    "sourceGridInterval": "15 arc-seconds",
+    "runtimeResolution": "2048 x 1024 px WMS image",
+    "runtimePixelSpacing": "Approximately 19.5 km per pixel at the equator after downsampling.",
+    "interpretiveUncertainty": "The 15 arc-second grid interval is not source-data accuracy. Underlying bathymetry is heterogeneous and includes interpolated areas.",
+    "purpose": "Low-amplitude bump shading only; not exposed as analytical elevation values.",
+    "sourceUrl": "https://wms.gebco.net/mapserv",
+    "citation": "GEBCO Compilation Group (2024) GEBCO 2024 Grid, doi:10.5285/1c44ce99-0a0d-5f4f-e063-7086abc0ea0f.",
+    "accessedAt": "2026-07-28",
+    "sha256": "eb7f806ba551c965bb75ea68c636d7b3dff18ba82e19222fb263e4d800301b43"
+  }
+}

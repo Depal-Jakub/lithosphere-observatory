@@ -1,0 +1,76 @@
+{
+  "name": "lithosphere-observatory",
+  "version": "1.0.0",
+  "description": "Interactive WebGL deep-Earth observatory with source-backed geoscience data and real-time scientific visualization.",
+  "author": "Jakub Paluszkiewicz",
+  "license": "MIT",
+  "homepage": "https://depal-jakub.github.io/lithosphere-observatory/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Depal-Jakub/lithosphere-observatory.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Depal-Jakub/lithosphere-observatory/issues"
+  },
+  "keywords": [
+    "threejs",
+    "webgl",
+    "react",
+    "typescript",
+    "geoscience",
+    "seismic",
+    "data-visualization",
+    "earth-science"
+  ],
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "check": "npm run validate-datasets && npm test && npm run build",
+    "generate-earthquakes": "node scripts/ingest-earthquakes.mjs",
+    "generate-plates": "node scripts/ingest-pb2002.mjs",
+    "generate-stations": "node scripts/ingest-stations.mjs",
+    "generate-boreholes": "node scripts/generate-boreholes.mjs",
+    "generate-surface": "node scripts/ingest-surface-relief.mjs",
+    "generate-volume": "node scripts/generate-volume.mjs",
+    "validate-datasets": "node scripts/validate-datasets.mjs",
+    "generate-data": "npm run generate-surface && npm run generate-plates && npm run generate-earthquakes && npm run generate-stations && npm run generate-boreholes && npm run generate-volume && npm run validate-datasets",
+    "generate-data:offline": "node scripts/ingest-pb2002.mjs --offline && node scripts/ingest-earthquakes.mjs --offline && node scripts/ingest-stations.mjs --offline && npm run generate-boreholes && npm run generate-volume && npm run validate-datasets"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "^5.2.8",
+    "@fontsource/space-grotesk": "^5.2.8",
+    "@react-three/drei": "^10.7.7",
+    "@react-three/fiber": "^9.3.0",
+    "d3-contour": "^4.0.2",
+    "d3-geo": "^3.1.1",
+    "framer-motion": "^12.23.12",
+    "html-to-image": "^1.11.13",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "three": "^0.179.1",
+    "three-mesh-bvh": "^0.9.1",
+    "zustand": "^5.0.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.54.1",
+    "@testing-library/jest-dom": "^6.6.4",
+    "@testing-library/react": "^16.3.0",
+    "@types/d3-contour": "^3.0.6",
+    "@types/node": "^24.1.0",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "@vitejs/plugin-react": "^4.7.0",
+    "jsdom": "^26.1.0",
+    "typescript": "^5.8.3",
+    "vite": "^7.0.6",
+    "vitest": "^3.2.4"
+  }
+}

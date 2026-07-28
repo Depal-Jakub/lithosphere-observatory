@@ -1,0 +1,3479 @@
+{
+  "schema": "lithosphere.synthetic.boreholes.v1",
+  "seed": "lithosphere-boreholes-v1",
+  "generatedAt": "2026-07-28T01:42:31.000Z",
+  "units": {
+    "longitude": "degrees",
+    "latitude": "degrees",
+    "depth": "km",
+    "temperature": "C",
+    "porosity": "percent",
+    "conductivity": "W/mK"
+  },
+  "boreholes": [
+    {
+      "id": "BH-01",
+      "name": "Atacama Shear A",
+      "region": "Atacama Shear",
+      "deviated": false,
+      "collar": {
+        "longitude": -73.071057,
+        "latitude": -24.8055
+      },
+      "maxDepthKm": 12.14,
+      "path": [
+        {
+          "longitude": -73.071057,
+          "latitude": -24.8055,
+          "depthKm": 0
+        },
+        {
+          "longitude": -73.07055,
+          "latitude": -24.8059,
+          "depthKm": 1.518
+        },
+        {
+          "longitude": -73.069027,
+          "latitude": -24.807,
+          "depthKm": 3.035
+        },
+        {
+          "longitude": -73.06649,
+          "latitude": -24.809,
+          "depthKm": 4.553
+        },
+        {
+          "longitude": -73.062938,
+          "latitude": -24.8116,
+          "depthKm": 6.07
+        },
+        {
+          "longitude": -73.058372,
+          "latitude": -24.8151,
+          "depthKm": 7.588
+        },
+        {
+          "longitude": -73.05279,
+          "latitude": -24.8193,
+          "depthKm": 9.105
+        },
+        {
+          "longitude": -73.046194,
+          "latitude": -24.8243,
+          "depthKm": 10.623
+        },
+        {
+          "longitude": -73.038583,
+          "latitude": -24.8301,
+          "depthKm": 12.14
+        }
+      ],
+      "intervals": [
+        {
+          "id": "bh-01-int-01",
+          "fromKm": 0,
+          "toKm": 1.078,
+          "lithology": "Metasediment",
+          "temperatureC": 38.2,
+          "porosityPct": 17.2,
+          "conductivityWmK": 3.34,
+          "sample": "Atacama Shear thin-section",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-01-int-02",
+          "fromKm": 1.078,
+          "toKm": 1.927,
+          "lithology": "Metasediment",
+          "temperatureC": 72.5,
+          "porosityPct": 16.7,
+          "conductivityWmK": 2.11,
+          "sample": "Atacama Shear log",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-01-int-03",
+          "fromKm": 1.927,
+          "toKm": 3.573,
+          "lithology": "Metasediment",
+          "temperatureC": 108.5,
+          "porosityPct": 15.6,
+          "conductivityWmK": 3.12,
+          "sample": "Atacama Shear cuttings",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-01-int-04",
+          "fromKm": 3.573,
+          "toKm": 5.236,
+          "lithology": "Eclogite",
+          "temperatureC": 127.1,
+          "porosityPct": 12.7,
+          "conductivityWmK": 4.06,
+          "sample": "Atacama Shear thin-section",
+          "qualityFlag": "A-"
+        },
+        {
+          "id": "bh-01-int-05",
+          "fromKm": 5.236,
+          "toKm": 7.354,
+          "lithology": "Peridotite",
+          "temperatureC": 208,
+          "porosityPct": 10.8,
+          "conductivityWmK": 2.59,
+          "sample": "Atacama Shear log",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-01-int-06",
+          "fromKm": 7.354,
+          "toKm": 8.524,
+          "lithology": "Metasediment",
+          "temperatureC": 226.8,
+          "porosityPct": 10.1,
+          "conductivityWmK": 2.02,
+          "sample": "Atacama Shear cuttings",
+          "qualityFlag": "C"
+        },
+        {
+          "id": "bh-01-int-07",
+          "fromKm": 8.524,
+          "toKm": 9.785,
+          "lithology": "Gabbro",
+          "temperatureC": 304.9,
+          "porosityPct": 10.8,
+          "conductivityWmK": 5.24,
+          "sample": "Atacama Shear core",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-01-int-08",
+          "fromKm": 9.785,
+          "toKm": 10.813,
+          "lithology": "Basalt",
+          "temperatureC": 301.2,
+          "porosityPct": 7.3,
+          "conductivityWmK": 2.48,
+          "sample": "Atacama Shear core",
+          "qualityFlag": "C"
+        },
+        {
+          "id": "bh-01-int-09",
+          "fromKm": 10.813,
+          "toKm": 11.483,
+          "lithology": "Serpentinite",
+          "temperatureC": 417.8,
+          "porosityPct": 10.7,
+          "conductivityWmK": 5.3,
+          "sample": "Atacama Shear thin-section",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-01-int-10",
+          "fromKm": 11.483,
+          "toKm": 12.14,
+          "lithology": "Eclogite",
+          "temperatureC": 430,
+          "porosityPct": 7.3,
+          "conductivityWmK": 4.84,
+          "sample": "Atacama Shear cuttings",
+          "qualityFlag": "C"
+        }
+      ]
+    },
+    {
+      "id": "BH-02",
+      "name": "Iceland Ridge B",
+      "region": "Iceland Ridge",
+      "deviated": true,
+      "collar": {
+        "longitude": -16.334082,
+        "latitude": 65.5737
+      },
+      "maxDepthKm": 3.76,
+      "path": [
+        {
+          "longitude": -16.334082,
+          "latitude": 65.5737,
+          "depthKm": 0
+        },
+        {
+          "longitude": -16.331776,
+          "latitude": 65.5716,
+          "depthKm": 0.47
+        },
+        {
+          "longitude": -16.324857,
+          "latitude": 65.5652,
+          "depthKm": 0.94
+        },
+        {
+          "longitude": -16.313327,
+          "latitude": 65.5546,
+          "depthKm": 1.41
+        },
+        {
+          "longitude": -16.297183,
+          "latitude": 65.5397,
+          "depthKm": 1.88
+        },
+        {
+          "longitude": -16.276428,
+          "latitude": 65.5205,
+          "depthKm": 2.35
+        },
+        {
+          "longitude": -16.25106,
+          "latitude": 65.4972,
+          "depthKm": 2.82
+        },
+        {
+          "longitude": -16.22108,
+          "latitude": 65.4695,
+          "depthKm": 3.29
+        },
+        {
+          "longitude": -16.186487,
+          "latitude": 65.4376,
+          "depthKm": 3.76
+        }
+      ],
+      "intervals": [
+        {
+          "id": "bh-02-int-01",
+          "fromKm": 0,
+          "toKm": 2.047,
+          "lithology": "Eclogite",
+          "temperatureC": 45.1,
+          "porosityPct": 18.4,
+          "conductivityWmK": 4.49,
+          "sample": "Iceland Ridge thin-section",
+          "qualityFlag": "C"
+        },
+        {
+          "id": "bh-02-int-02",
+          "fromKm": 2.047,
+          "toKm": 3.76,
+          "lithology": "Metasediment",
+          "temperatureC": 100.7,
+          "porosityPct": 16.9,
+          "conductivityWmK": 3.17,
+          "sample": "Iceland Ridge core",
+          "qualityFlag": "C"
+        }
+      ]
+    },
+    {
+      "id": "BH-03",
+      "name": "Cascadia Forearc C",
+      "region": "Cascadia Forearc",
+      "deviated": true,
+      "collar": {
+        "longitude": -123.981631,
+        "latitude": 42.5291
+      },
+      "maxDepthKm": 8.1,
+      "path": [
+        {
+          "longitude": -123.981631,
+          "latitude": 42.5291,
+          "depthKm": 0
+        },
+        {
+          "longitude": -123.982648,
+          "latitude": 42.5307,
+          "depthKm": 1.013
+        },
+        {
+          "longitude": -123.985701,
+          "latitude": 42.5356,
+          "depthKm": 2.025
+        },
+        {
+          "longitude": -123.990787,
+          "latitude": 42.5438,
+          "depthKm": 3.037
+        },
+        {
+          "longitude": -123.997909,
+          "latitude": 42.5553,
+          "depthKm": 4.05
+        },
+        {
+          "longitude": -124.007066,
+          "latitude": 42.57,
+          "depthKm": 5.063
+        },
+        {
+          "longitude": -124.018257,
+          "latitude": 42.5879,
+          "depthKm": 6.075
+        },
+        {
+          "longitude": -124.031483,
+          "latitude": 42.6092,
+          "depthKm": 7.087
+        },
+        {
+          "longitude": -124.046744,
+          "latitude": 42.6337,
+          "depthKm": 8.1
+        }
+      ],
+      "intervals": [
+        {
+          "id": "bh-03-int-01",
+          "fromKm": 0,
+          "toKm": 2.185,
+          "lithology": "Eclogite",
+          "temperatureC": 45.7,
+          "porosityPct": 16.9,
+          "conductivityWmK": 4.75,
+          "sample": "Cascadia Forearc core",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-03-int-02",
+          "fromKm": 2.185,
+          "toKm": 3.439,
+          "lithology": "Schist",
+          "temperatureC": 100.9,
+          "porosityPct": 15.5,
+          "conductivityWmK": 1.92,
+          "sample": "Cascadia Forearc log",
+          "qualityFlag": "A-"
+        },
+        {
+          "id": "bh-03-int-03",
+          "fromKm": 3.439,
+          "toKm": 3.979,
+          "lithology": "Metasediment",
+          "temperatureC": 136.5,
+          "porosityPct": 15,
+          "conductivityWmK": 2.4,
+          "sample": "Cascadia Forearc cuttings",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-03-int-04",
+          "fromKm": 3.979,
+          "toKm": 5.276,
+          "lithology": "Eclogite",
+          "temperatureC": 149.3,
+          "porosityPct": 11.3,
+          "conductivityWmK": 4.4,
+          "sample": "Cascadia Forearc thin-section",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-03-int-05",
+          "fromKm": 5.276,
+          "toKm": 6.34,
+          "lithology": "Metasediment",
+          "temperatureC": 243.3,
+          "porosityPct": 14.5,
+          "conductivityWmK": 5.32,
+          "sample": "Cascadia Forearc cuttings",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-03-int-06",
+          "fromKm": 6.34,
+          "toKm": 7.382,
+          "lithology": "Basalt",
+          "temperatureC": 283.9,
+          "porosityPct": 11.6,
+          "conductivityWmK": 2.49,
+          "sample": "Cascadia Forearc log",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-03-int-07",
+          "fromKm": 7.382,
+          "toKm": 8.1,
+          "lithology": "Serpentinite",
+          "temperatureC": 316.3,
+          "porosityPct": 12.4,
+          "conductivityWmK": 4,
+          "sample": "Cascadia Forearc core",
+          "qualityFlag": "C"
+        }
+      ]
+    },
+    {
+      "id": "BH-04",
+      "name": "East African Rift A",
+      "region": "East African Rift",
+      "deviated": true,
+      "collar": {
+        "longitude": 39.045686,
+        "latitude": -4.4527
+      },
+      "maxDepthKm": 12.23,
+      "path": [
+        {
+          "longitude": 39.045686,
+          "latitude": -4.4527,
+          "depthKm": 0
+        },
+        {
+          "longitude": 39.039301,
+          "latitude": -4.4534,
+          "depthKm": 1.529
+        },
+        {
+          "longitude": 39.020145,
+          "latitude": -4.4553,
+          "depthKm": 3.058
+        },
+        {
+          "longitude": 38.988218,
+          "latitude": -4.4586,
+          "depthKm": 4.586
+        },
+        {
+          "longitude": 38.94352,
+          "latitude": -4.4632,
+          "depthKm": 6.115
+        },
+        {
+          "longitude": 38.886052,
+          "latitude": -4.4692,
+          "depthKm": 7.644
+        },
+        {
+          "longitude": 38.815813,
+          "latitude": -4.4764,
+          "depthKm": 9.173
+        },
+        {
+          "longitude": 38.732804,
+          "latitude": -4.485,
+          "depthKm": 10.701
+        },
+        {
+          "longitude": 38.637024,
+          "latitude": -4.4949,
+          "depthKm": 12.23
+        }
+      ],
+      "intervals": [
+        {
+          "id": "bh-04-int-01",
+          "fromKm": 0,
+          "toKm": 1.416,
+          "lithology": "Eclogite",
+          "temperatureC": 39.7,
+          "porosityPct": 17.8,
+          "conductivityWmK": 2.26,
+          "sample": "East African Rift core",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-04-int-02",
+          "fromKm": 1.416,
+          "toKm": 3.533,
+          "lithology": "Serpentinite",
+          "temperatureC": 84.3,
+          "porosityPct": 16.4,
+          "conductivityWmK": 2.34,
+          "sample": "East African Rift log",
+          "qualityFlag": "C"
+        },
+        {
+          "id": "bh-04-int-03",
+          "fromKm": 3.533,
+          "toKm": 5.519,
+          "lithology": "Eclogite",
+          "temperatureC": 159.5,
+          "porosityPct": 13.4,
+          "conductivityWmK": 4.48,
+          "sample": "East African Rift log",
+          "qualityFlag": "C"
+        },
+        {
+          "id": "bh-04-int-04",
+          "fromKm": 5.519,
+          "toKm": 6.099,
+          "lithology": "Metasediment",
+          "temperatureC": 174.3,
+          "porosityPct": 11.4,
+          "conductivityWmK": 2.84,
+          "sample": "East African Rift log",
+          "qualityFlag": "C"
+        },
+        {
+          "id": "bh-04-int-05",
+          "fromKm": 6.099,
+          "toKm": 7.974,
+          "lithology": "Granodiorite",
+          "temperatureC": 197.2,
+          "porosityPct": 12,
+          "conductivityWmK": 4.43,
+          "sample": "East African Rift log",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-04-int-06",
+          "fromKm": 7.974,
+          "toKm": 10.048,
+          "lithology": "Gabbro",
+          "temperatureC": 367.3,
+          "porosityPct": 6.8,
+          "conductivityWmK": 3.34,
+          "sample": "East African Rift log",
+          "qualityFlag": "C"
+        },
+        {
+          "id": "bh-04-int-07",
+          "fromKm": 10.048,
+          "toKm": 10.868,
+          "lithology": "Metasediment",
+          "temperatureC": 409,
+          "porosityPct": 5.1,
+          "conductivityWmK": 4.44,
+          "sample": "East African Rift log",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-04-int-08",
+          "fromKm": 10.868,
+          "toKm": 12.23,
+          "lithology": "Peridotite",
+          "temperatureC": 363.5,
+          "porosityPct": 11.2,
+          "conductivityWmK": 2.21,
+          "sample": "East African Rift core",
+          "qualityFlag": "B"
+        }
+      ]
+    },
+    {
+      "id": "BH-05",
+      "name": "Zagros Fold Belt B",
+      "region": "Zagros Fold Belt",
+      "deviated": true,
+      "collar": {
+        "longitude": 52.123704,
+        "latitude": 32.0457
+      },
+      "maxDepthKm": 3.71,
+      "path": [
+        {
+          "longitude": 52.123704,
+          "latitude": 32.0457,
+          "depthKm": 0
+        },
+        {
+          "longitude": 52.121842,
+          "latitude": 32.0452,
+          "depthKm": 0.464
+        },
+        {
+          "longitude": 52.116256,
+          "latitude": 32.0437,
+          "depthKm": 0.928
+        },
+        {
+          "longitude": 52.106945,
+          "latitude": 32.0412,
+          "depthKm": 1.391
+        },
+        {
+          "longitude": 52.09391,
+          "latitude": 32.0378,
+          "depthKm": 1.855
+        },
+        {
+          "longitude": 52.077151,
+          "latitude": 32.0333,
+          "depthKm": 2.319
+        },
+        {
+          "longitude": 52.056668,
+          "latitude": 32.0279,
+          "depthKm": 2.782
+        },
+        {
+          "longitude": 52.03246,
+          "latitude": 32.0214,
+          "depthKm": 3.246
+        },
+        {
+          "longitude": 52.004528,
+          "latitude": 32.014,
+          "depthKm": 3.71
+        }
+      ],
+      "intervals": [
+        {
+          "id": "bh-05-int-01",
+          "fromKm": 0,
+          "toKm": 1.045,
+          "lithology": "Gabbro",
+          "temperatureC": 34,
+          "porosityPct": 19.8,
+          "conductivityWmK": 4.85,
+          "sample": "Zagros Fold Belt thin-section",
+          "qualityFlag": "A-"
+        },
+        {
+          "id": "bh-05-int-02",
+          "fromKm": 1.045,
+          "toKm": 2.869,
+          "lithology": "Gabbro",
+          "temperatureC": 65.5,
+          "porosityPct": 16.9,
+          "conductivityWmK": 3.41,
+          "sample": "Zagros Fold Belt core",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-05-int-03",
+          "fromKm": 2.869,
+          "toKm": 3.71,
+          "lithology": "Basalt",
+          "temperatureC": 110.8,
+          "porosityPct": 14.7,
+          "conductivityWmK": 4.28,
+          "sample": "Zagros Fold Belt log",
+          "qualityFlag": "A"
+        }
+      ]
+    },
+    {
+      "id": "BH-06",
+      "name": "Kermadec Arc C",
+      "region": "Kermadec Arc",
+      "deviated": true,
+      "collar": {
+        "longitude": -179.93259,
+        "latitude": -28.1494
+      },
+      "maxDepthKm": 7.21,
+      "path": [
+        {
+          "longitude": -179.93259,
+          "latitude": -28.1494,
+          "depthKm": 0
+        },
+        {
+          "longitude": -179.930044,
+          "latitude": -28.1534,
+          "depthKm": 0.901
+        },
+        {
+          "longitude": -179.922405,
+          "latitude": -28.1652,
+          "depthKm": 1.803
+        },
+        {
+          "longitude": -179.909674,
+          "latitude": -28.185,
+          "depthKm": 2.704
+        },
+        {
+          "longitude": -179.891851,
+          "latitude": -28.2127,
+          "depthKm": 3.605
+        },
+        {
+          "longitude": -179.868935,
+          "latitude": -28.2484,
+          "depthKm": 4.506
+        },
+        {
+          "longitude": -179.840927,
+          "latitude": -28.2919,
+          "depthKm": 5.408
+        },
+        {
+          "longitude": -179.807826,
+          "latitude": -28.3434,
+          "depthKm": 6.309
+        },
+        {
+          "longitude": -179.769633,
+          "latitude": -28.4028,
+          "depthKm": 7.21
+        }
+      ],
+      "intervals": [
+        {
+          "id": "bh-06-int-01",
+          "fromKm": 0,
+          "toKm": 1.182,
+          "lithology": "Eclogite",
+          "temperatureC": 36.6,
+          "porosityPct": 15.5,
+          "conductivityWmK": 3.72,
+          "sample": "Kermadec Arc thin-section",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-06-int-02",
+          "fromKm": 1.182,
+          "toKm": 1.802,
+          "lithology": "Peridotite",
+          "temperatureC": 66.6,
+          "porosityPct": 15.9,
+          "conductivityWmK": 4.26,
+          "sample": "Kermadec Arc core",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-06-int-03",
+          "fromKm": 1.802,
+          "toKm": 3.065,
+          "lithology": "Basalt",
+          "temperatureC": 107.4,
+          "porosityPct": 17.1,
+          "conductivityWmK": 4.6,
+          "sample": "Kermadec Arc cuttings",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-06-int-04",
+          "fromKm": 3.065,
+          "toKm": 4.728,
+          "lithology": "Metasediment",
+          "temperatureC": 144.6,
+          "porosityPct": 12.6,
+          "conductivityWmK": 4.2,
+          "sample": "Kermadec Arc log",
+          "qualityFlag": "A-"
+        },
+        {
+          "id": "bh-06-int-05",
+          "fromKm": 4.728,
+          "toKm": 6.837,
+          "lithology": "Peridotite",
+          "temperatureC": 219.7,
+          "porosityPct": 11.8,
+          "conductivityWmK": 4.6,
+          "sample": "Kermadec Arc log",
+          "qualityFlag": "A-"
+        },
+        {
+          "id": "bh-06-int-06",
+          "fromKm": 6.837,
+          "toKm": 7.21,
+          "lithology": "Metasediment",
+          "temperatureC": 198.6,
+          "porosityPct": 10.5,
+          "conductivityWmK": 2.95,
+          "sample": "Kermadec Arc thin-section",
+          "qualityFlag": "A-"
+        }
+      ]
+    },
+    {
+      "id": "BH-07",
+      "name": "Himalayan Foreland A",
+      "region": "Himalayan Foreland",
+      "deviated": false,
+      "collar": {
+        "longitude": 84.120524,
+        "latitude": 30.1249
+      },
+      "maxDepthKm": 3.21,
+      "path": [
+        {
+          "longitude": 84.120524,
+          "latitude": 30.1249,
+          "depthKm": 0
+        },
+        {
+          "longitude": 84.121084,
+          "latitude": 30.1247,
+          "depthKm": 0.401
+        },
+        {
+          "longitude": 84.122765,
+          "latitude": 30.1243,
+          "depthKm": 0.803
+        },
+        {
+          "longitude": 84.125567,
+          "latitude": 30.1235,
+          "depthKm": 1.204
+        },
+        {
+          "longitude": 84.129489,
+          "latitude": 30.1224,
+          "depthKm": 1.605
+        },
+        {
+          "longitude": 84.134532,
+          "latitude": 30.121,
+          "depthKm": 2.006
+        },
+        {
+          "longitude": 84.140695,
+          "latitude": 30.1192,
+          "depthKm": 2.407
+        },
+        {
+          "longitude": 84.147979,
+          "latitude": 30.1172,
+          "depthKm": 2.809
+        },
+        {
+          "longitude": 84.156384,
+          "latitude": 30.1148,
+          "depthKm": 3.21
+        }
+      ],
+      "intervals": [
+        {
+          "id": "bh-07-int-01",
+          "fromKm": 0,
+          "toKm": 0.905,
+          "lithology": "Metasediment",
+          "temperatureC": 32.6,
+          "porosityPct": 16.1,
+          "conductivityWmK": 4.66,
+          "sample": "Himalayan Foreland cuttings",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-07-int-02",
+          "fromKm": 0.905,
+          "toKm": 1.821,
+          "lithology": "Peridotite",
+          "temperatureC": 59.9,
+          "porosityPct": 16.6,
+          "conductivityWmK": 2.54,
+          "sample": "Himalayan Foreland cuttings",
+          "qualityFlag": "C"
+        },
+        {
+          "id": "bh-07-int-03",
+          "fromKm": 1.821,
+          "toKm": 3.21,
+          "lithology": "Metasediment",
+          "temperatureC": 87.1,
+          "porosityPct": 16.8,
+          "conductivityWmK": 4.78,
+          "sample": "Himalayan Foreland log",
+          "qualityFlag": "B"
+        }
+      ]
+    },
+    {
+      "id": "BH-08",
+      "name": "Caribbean Transform B",
+      "region": "Caribbean Transform",
+      "deviated": true,
+      "collar": {
+        "longitude": -71.036902,
+        "latitude": 16.8531
+      },
+      "maxDepthKm": 12.35,
+      "path": [
+        {
+          "longitude": -71.036902,
+          "latitude": 16.8531,
+          "depthKm": 0
+        },
+        {
+          "longitude": -71.038273,
+          "latitude": 16.8492,
+          "depthKm": 1.544
+        },
+        {
+          "longitude": -71.042385,
+          "latitude": 16.8377,
+          "depthKm": 3.088
+        },
+        {
+          "longitude": -71.04924,
+          "latitude": 16.8184,
+          "depthKm": 4.631
+        },
+        {
+          "longitude": -71.058836,
+          "latitude": 16.7914,
+          "depthKm": 6.175
+        },
+        {
+          "longitude": -71.071174,
+          "latitude": 16.7567,
+          "depthKm": 7.719
+        },
+        {
+          "longitude": -71.086253,
+          "latitude": 16.7143,
+          "depthKm": 9.263
+        },
+        {
+          "longitude": -71.104075,
+          "latitude": 16.6642,
+          "depthKm": 10.806
+        },
+        {
+          "longitude": -71.124638,
+          "latitude": 16.6064,
+          "depthKm": 12.35
+        }
+      ],
+      "intervals": [
+        {
+          "id": "bh-08-int-01",
+          "fromKm": 0,
+          "toKm": 0.565,
+          "lithology": "Basalt",
+          "temperatureC": 28.2,
+          "porosityPct": 17.7,
+          "conductivityWmK": 5.21,
+          "sample": "Caribbean Transform cuttings",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-08-int-02",
+          "fromKm": 0.565,
+          "toKm": 1.053,
+          "lithology": "Peridotite",
+          "temperatureC": 46.3,
+          "porosityPct": 16.7,
+          "conductivityWmK": 3.46,
+          "sample": "Caribbean Transform thin-section",
+          "qualityFlag": "C"
+        },
+        {
+          "id": "bh-08-int-03",
+          "fromKm": 1.053,
+          "toKm": 3.097,
+          "lithology": "Schist",
+          "temperatureC": 96.7,
+          "porosityPct": 15.2,
+          "conductivityWmK": 2.62,
+          "sample": "Caribbean Transform thin-section",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-08-int-04",
+          "fromKm": 3.097,
+          "toKm": 4.316,
+          "lithology": "Gabbro",
+          "temperatureC": 135.5,
+          "porosityPct": 15,
+          "conductivityWmK": 4.71,
+          "sample": "Caribbean Transform thin-section",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-08-int-05",
+          "fromKm": 4.316,
+          "toKm": 6.093,
+          "lithology": "Basalt",
+          "temperatureC": 219.8,
+          "porosityPct": 12.8,
+          "conductivityWmK": 2.07,
+          "sample": "Caribbean Transform core",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-08-int-06",
+          "fromKm": 6.093,
+          "toKm": 6.813,
+          "lithology": "Granodiorite",
+          "temperatureC": 174.1,
+          "porosityPct": 13.5,
+          "conductivityWmK": 3.9,
+          "sample": "Caribbean Transform log",
+          "qualityFlag": "C"
+        },
+        {
+          "id": "bh-08-int-07",
+          "fromKm": 6.813,
+          "toKm": 8.206,
+          "lithology": "Eclogite",
+          "temperatureC": 208.1,
+          "porosityPct": 13.8,
+          "conductivityWmK": 1.82,
+          "sample": "Caribbean Transform core",
+          "qualityFlag": "C"
+        },
+        {
+          "id": "bh-08-int-08",
+          "fromKm": 8.206,
+          "toKm": 10.082,
+          "lithology": "Peridotite",
+          "temperatureC": 366.1,
+          "porosityPct": 6.7,
+          "conductivityWmK": 2.27,
+          "sample": "Caribbean Transform log",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-08-int-09",
+          "fromKm": 10.082,
+          "toKm": 12.104,
+          "lithology": "Basalt",
+          "temperatureC": 301.6,
+          "porosityPct": 7.5,
+          "conductivityWmK": 2.9,
+          "sample": "Caribbean Transform core",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-08-int-10",
+          "fromKm": 12.104,
+          "toKm": 12.35,
+          "lithology": "Schist",
+          "temperatureC": 339.2,
+          "porosityPct": 7.2,
+          "conductivityWmK": 2.31,
+          "sample": "Caribbean Transform log",
+          "qualityFlag": "A-"
+        }
+      ]
+    },
+    {
+      "id": "BH-09",
+      "name": "Atacama Shear C",
+      "region": "Atacama Shear",
+      "deviated": false,
+      "collar": {
+        "longitude": -67.388267,
+        "latitude": -23.8248
+      },
+      "maxDepthKm": 3.69,
+      "path": [
+        {
+          "longitude": -67.388267,
+          "latitude": -23.8248,
+          "depthKm": 0
+        },
+        {
+          "longitude": -67.388365,
+          "latitude": -23.8248,
+          "depthKm": 0.461
+        },
+        {
+          "longitude": -67.388659,
+          "latitude": -23.8248,
+          "depthKm": 0.923
+        },
+        {
+          "longitude": -67.38915,
+          "latitude": -23.8249,
+          "depthKm": 1.384
+        },
+        {
+          "longitude": -67.389836,
+          "latitude": -23.825,
+          "depthKm": 1.845
+        },
+        {
+          "longitude": -67.390718,
+          "latitude": -23.8251,
+          "depthKm": 2.306
+        },
+        {
+          "longitude": -67.391797,
+          "latitude": -23.8252,
+          "depthKm": 2.768
+        },
+        {
+          "longitude": -67.393072,
+          "latitude": -23.8254,
+          "depthKm": 3.229
+        },
+        {
+          "longitude": -67.394543,
+          "latitude": -23.8256,
+          "depthKm": 3.69
+        }
+      ],
+      "intervals": [
+        {
+          "id": "bh-09-int-01",
+          "fromKm": 0,
+          "toKm": 1.673,
+          "lithology": "Granodiorite",
+          "temperatureC": 49.9,
+          "porosityPct": 19.4,
+          "conductivityWmK": 2.26,
+          "sample": "Atacama Shear cuttings",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-09-int-02",
+          "fromKm": 1.673,
+          "toKm": 2.395,
+          "lithology": "Schist",
+          "temperatureC": 88.6,
+          "porosityPct": 16.3,
+          "conductivityWmK": 4.96,
+          "sample": "Atacama Shear core",
+          "qualityFlag": "A-"
+        },
+        {
+          "id": "bh-09-int-03",
+          "fromKm": 2.395,
+          "toKm": 3.69,
+          "lithology": "Granodiorite",
+          "temperatureC": 99.5,
+          "porosityPct": 17.4,
+          "conductivityWmK": 4.68,
+          "sample": "Atacama Shear cuttings",
+          "qualityFlag": "C"
+        }
+      ]
+    },
+    {
+      "id": "BH-10",
+      "name": "Iceland Ridge A",
+      "region": "Iceland Ridge",
+      "deviated": false,
+      "collar": {
+        "longitude": -18.589721,
+        "latitude": 63.8916
+      },
+      "maxDepthKm": 12.39,
+      "path": [
+        {
+          "longitude": -18.589721,
+          "latitude": 63.8916,
+          "depthKm": 0
+        },
+        {
+          "longitude": -18.589712,
+          "latitude": 63.8915,
+          "depthKm": 1.549
+        },
+        {
+          "longitude": -18.589684,
+          "latitude": 63.8912,
+          "depthKm": 3.098
+        },
+        {
+          "longitude": -18.589637,
+          "latitude": 63.8907,
+          "depthKm": 4.646
+        },
+        {
+          "longitude": -18.589572,
+          "latitude": 63.89,
+          "depthKm": 6.195
+        },
+        {
+          "longitude": -18.589488,
+          "latitude": 63.8891,
+          "depthKm": 7.744
+        },
+        {
+          "longitude": -18.589386,
+          "latitude": 63.888,
+          "depthKm": 9.293
+        },
+        {
+          "longitude": -18.589265,
+          "latitude": 63.8867,
+          "depthKm": 10.841
+        },
+        {
+          "longitude": -18.589125,
+          "latitude": 63.8852,
+          "depthKm": 12.39
+        }
+      ],
+      "intervals": [
+        {
+          "id": "bh-10-int-01",
+          "fromKm": 0,
+          "toKm": 0.76,
+          "lithology": "Peridotite",
+          "temperatureC": 29.1,
+          "porosityPct": 19.7,
+          "conductivityWmK": 3.19,
+          "sample": "Iceland Ridge cuttings",
+          "qualityFlag": "C"
+        },
+        {
+          "id": "bh-10-int-02",
+          "fromKm": 0.76,
+          "toKm": 2.581,
+          "lithology": "Basalt",
+          "temperatureC": 60.8,
+          "porosityPct": 18.6,
+          "conductivityWmK": 3,
+          "sample": "Iceland Ridge cuttings",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-10-int-03",
+          "fromKm": 2.581,
+          "toKm": 3.91,
+          "lithology": "Basalt",
+          "temperatureC": 135.9,
+          "porosityPct": 15,
+          "conductivityWmK": 4.66,
+          "sample": "Iceland Ridge cuttings",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-10-int-04",
+          "fromKm": 3.91,
+          "toKm": 4.816,
+          "lithology": "Serpentinite",
+          "temperatureC": 158.9,
+          "porosityPct": 12.2,
+          "conductivityWmK": 2.33,
+          "sample": "Iceland Ridge core",
+          "qualityFlag": "A-"
+        },
+        {
+          "id": "bh-10-int-05",
+          "fromKm": 4.816,
+          "toKm": 6.359,
+          "lithology": "Metasediment",
+          "temperatureC": 246.4,
+          "porosityPct": 11.8,
+          "conductivityWmK": 3.5,
+          "sample": "Iceland Ridge log",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-10-int-06",
+          "fromKm": 6.359,
+          "toKm": 7.663,
+          "lithology": "Serpentinite",
+          "temperatureC": 249.6,
+          "porosityPct": 10.7,
+          "conductivityWmK": 2,
+          "sample": "Iceland Ridge log",
+          "qualityFlag": "C"
+        },
+        {
+          "id": "bh-10-int-07",
+          "fromKm": 7.663,
+          "toKm": 8.377,
+          "lithology": "Gabbro",
+          "temperatureC": 229.7,
+          "porosityPct": 13.4,
+          "conductivityWmK": 2.1,
+          "sample": "Iceland Ridge core",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-10-int-08",
+          "fromKm": 8.377,
+          "toKm": 9.284,
+          "lithology": "Serpentinite",
+          "temperatureC": 377,
+          "porosityPct": 5.2,
+          "conductivityWmK": 3.16,
+          "sample": "Iceland Ridge thin-section",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-10-int-09",
+          "fromKm": 9.284,
+          "toKm": 11.315,
+          "lithology": "Eclogite",
+          "temperatureC": 367.6,
+          "porosityPct": 5.1,
+          "conductivityWmK": 4.94,
+          "sample": "Iceland Ridge cuttings",
+          "qualityFlag": "A-"
+        },
+        {
+          "id": "bh-10-int-10",
+          "fromKm": 11.315,
+          "toKm": 12.022,
+          "lithology": "Eclogite",
+          "temperatureC": 306.8,
+          "porosityPct": 1.3,
+          "conductivityWmK": 2.62,
+          "sample": "Iceland Ridge thin-section",
+          "qualityFlag": "A-"
+        },
+        {
+          "id": "bh-10-int-11",
+          "fromKm": 12.022,
+          "toKm": 12.39,
+          "lithology": "Schist",
+          "temperatureC": 507.7,
+          "porosityPct": 3.2,
+          "conductivityWmK": 2.88,
+          "sample": "Iceland Ridge thin-section",
+          "qualityFlag": "A-"
+        }
+      ]
+    },
+    {
+      "id": "BH-11",
+      "name": "Cascadia Forearc B",
+      "region": "Cascadia Forearc",
+      "deviated": true,
+      "collar": {
+        "longitude": -124.343302,
+        "latitude": 43.3267
+      },
+      "maxDepthKm": 13.79,
+      "path": [
+        {
+          "longitude": -124.343302,
+          "latitude": 43.3267,
+          "depthKm": 0
+        },
+        {
+          "longitude": -124.347664,
+          "latitude": 43.3303,
+          "depthKm": 1.724
+        },
+        {
+          "longitude": -124.360752,
+          "latitude": 43.3411,
+          "depthKm": 3.448
+        },
+        {
+          "longitude": -124.382563,
+          "latitude": 43.3591,
+          "depthKm": 5.171
+        },
+        {
+          "longitude": -124.4131,
+          "latitude": 43.3842,
+          "depthKm": 6.895
+        },
+        {
+          "longitude": -124.452361,
+          "latitude": 43.4166,
+          "depthKm": 8.619
+        },
+        {
+          "longitude": -124.500348,
+          "latitude": 43.4561,
+          "depthKm": 10.343
+        },
+        {
+          "longitude": -124.557058,
+          "latitude": 43.5028,
+          "depthKm": 12.066
+        },
+        {
+          "longitude": -124.622494,
+          "latitude": 43.5568,
+          "depthKm": 13.79
+        }
+      ],
+      "intervals": [
+        {
+          "id": "bh-11-int-01",
+          "fromKm": 0,
+          "toKm": 0.987,
+          "lithology": "Schist",
+          "temperatureC": 30.8,
+          "porosityPct": 20.3,
+          "conductivityWmK": 2.52,
+          "sample": "Cascadia Forearc cuttings",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-11-int-02",
+          "fromKm": 0.987,
+          "toKm": 2.649,
+          "lithology": "Serpentinite",
+          "temperatureC": 65,
+          "porosityPct": 14.6,
+          "conductivityWmK": 3.72,
+          "sample": "Cascadia Forearc cuttings",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-11-int-03",
+          "fromKm": 2.649,
+          "toKm": 3.703,
+          "lithology": "Eclogite",
+          "temperatureC": 106.4,
+          "porosityPct": 13.2,
+          "conductivityWmK": 4.7,
+          "sample": "Cascadia Forearc thin-section",
+          "qualityFlag": "C"
+        },
+        {
+          "id": "bh-11-int-04",
+          "fromKm": 3.703,
+          "toKm": 5.626,
+          "lithology": "Schist",
+          "temperatureC": 175.3,
+          "porosityPct": 14.9,
+          "conductivityWmK": 3.85,
+          "sample": "Cascadia Forearc log",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-11-int-05",
+          "fromKm": 5.626,
+          "toKm": 6.242,
+          "lithology": "Peridotite",
+          "temperatureC": 192.6,
+          "porosityPct": 12.2,
+          "conductivityWmK": 4.29,
+          "sample": "Cascadia Forearc log",
+          "qualityFlag": "A-"
+        },
+        {
+          "id": "bh-11-int-06",
+          "fromKm": 6.242,
+          "toKm": 8.332,
+          "lithology": "Eclogite",
+          "temperatureC": 263.9,
+          "porosityPct": 9.2,
+          "conductivityWmK": 4.15,
+          "sample": "Cascadia Forearc cuttings",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-11-int-07",
+          "fromKm": 8.332,
+          "toKm": 10.142,
+          "lithology": "Basalt",
+          "temperatureC": 266.8,
+          "porosityPct": 9.2,
+          "conductivityWmK": 1.89,
+          "sample": "Cascadia Forearc thin-section",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-11-int-08",
+          "fromKm": 10.142,
+          "toKm": 11.051,
+          "lithology": "Schist",
+          "temperatureC": 418.5,
+          "porosityPct": 7.9,
+          "conductivityWmK": 3.09,
+          "sample": "Cascadia Forearc core",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-11-int-09",
+          "fromKm": 11.051,
+          "toKm": 12.734,
+          "lithology": "Metasediment",
+          "temperatureC": 358.4,
+          "porosityPct": 3.4,
+          "conductivityWmK": 2.36,
+          "sample": "Cascadia Forearc log",
+          "qualityFlag": "C"
+        },
+        {
+          "id": "bh-11-int-10",
+          "fromKm": 12.734,
+          "toKm": 13.79,
+          "lithology": "Eclogite",
+          "temperatureC": 476.1,
+          "porosityPct": 9.1,
+          "conductivityWmK": 2.16,
+          "sample": "Cascadia Forearc core",
+          "qualityFlag": "A-"
+        }
+      ]
+    },
+    {
+      "id": "BH-12",
+      "name": "East African Rift C",
+      "region": "East African Rift",
+      "deviated": false,
+      "collar": {
+        "longitude": 33.975562,
+        "latitude": -0.1253
+      },
+      "maxDepthKm": 11.86,
+      "path": [
+        {
+          "longitude": 33.975562,
+          "latitude": -0.1253,
+          "depthKm": 0
+        },
+        {
+          "longitude": 33.975803,
+          "latitude": -0.1252,
+          "depthKm": 1.483
+        },
+        {
+          "longitude": 33.976525,
+          "latitude": -0.1247,
+          "depthKm": 2.965
+        },
+        {
+          "longitude": 33.977728,
+          "latitude": -0.124,
+          "depthKm": 4.448
+        },
+        {
+          "longitude": 33.979412,
+          "latitude": -0.1229,
+          "depthKm": 5.93
+        },
+        {
+          "longitude": 33.981578,
+          "latitude": -0.1216,
+          "depthKm": 7.413
+        },
+        {
+          "longitude": 33.984225,
+          "latitude": -0.12,
+          "depthKm": 8.895
+        },
+        {
+          "longitude": 33.987354,
+          "latitude": -0.1181,
+          "depthKm": 10.378
+        },
+        {
+          "longitude": 33.990964,
+          "latitude": -0.1159,
+          "depthKm": 11.86
+        }
+      ],
+      "intervals": [
+        {
+          "id": "bh-12-int-01",
+          "fromKm": 0,
+          "toKm": 0.91,
+          "lithology": "Granodiorite",
+          "temperatureC": 34.1,
+          "porosityPct": 15.8,
+          "conductivityWmK": 3.12,
+          "sample": "East African Rift thin-section",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-12-int-02",
+          "fromKm": 0.91,
+          "toKm": 2.751,
+          "lithology": "Eclogite",
+          "temperatureC": 91.4,
+          "porosityPct": 17.7,
+          "conductivityWmK": 4.88,
+          "sample": "East African Rift thin-section",
+          "qualityFlag": "A-"
+        },
+        {
+          "id": "bh-12-int-03",
+          "fromKm": 2.751,
+          "toKm": 3.34,
+          "lithology": "Metasediment",
+          "temperatureC": 115.9,
+          "porosityPct": 17.5,
+          "conductivityWmK": 2.55,
+          "sample": "East African Rift core",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-12-int-04",
+          "fromKm": 3.34,
+          "toKm": 4.251,
+          "lithology": "Metasediment",
+          "temperatureC": 127.2,
+          "porosityPct": 14,
+          "conductivityWmK": 3.24,
+          "sample": "East African Rift core",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-12-int-05",
+          "fromKm": 4.251,
+          "toKm": 4.782,
+          "lithology": "Metasediment",
+          "temperatureC": 171.1,
+          "porosityPct": 16.7,
+          "conductivityWmK": 2.16,
+          "sample": "East African Rift cuttings",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-12-int-06",
+          "fromKm": 4.782,
+          "toKm": 6.865,
+          "lithology": "Gabbro",
+          "temperatureC": 250.4,
+          "porosityPct": 12.8,
+          "conductivityWmK": 4.15,
+          "sample": "East African Rift cuttings",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-12-int-07",
+          "fromKm": 6.865,
+          "toKm": 8.306,
+          "lithology": "Serpentinite",
+          "temperatureC": 251.4,
+          "porosityPct": 9.6,
+          "conductivityWmK": 4.22,
+          "sample": "East African Rift core",
+          "qualityFlag": "C"
+        },
+        {
+          "id": "bh-12-int-08",
+          "fromKm": 8.306,
+          "toKm": 9.598,
+          "lithology": "Gabbro",
+          "temperatureC": 312.2,
+          "porosityPct": 6.1,
+          "conductivityWmK": 3.16,
+          "sample": "East African Rift cuttings",
+          "qualityFlag": "C"
+        },
+        {
+          "id": "bh-12-int-09",
+          "fromKm": 9.598,
+          "toKm": 10.791,
+          "lithology": "Schist",
+          "temperatureC": 316.1,
+          "porosityPct": 5.1,
+          "conductivityWmK": 3.97,
+          "sample": "East African Rift thin-section",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-12-int-10",
+          "fromKm": 10.791,
+          "toKm": 11.86,
+          "lithology": "Basalt",
+          "temperatureC": 456.8,
+          "porosityPct": 10.5,
+          "conductivityWmK": 5.3,
+          "sample": "East African Rift cuttings",
+          "qualityFlag": "A-"
+        }
+      ]
+    },
+    {
+      "id": "BH-13",
+      "name": "Zagros Fold Belt A",
+      "region": "Zagros Fold Belt",
+      "deviated": true,
+      "collar": {
+        "longitude": 53.008339,
+        "latitude": 29.9152
+      },
+      "maxDepthKm": 5.51,
+      "path": [
+        {
+          "longitude": 53.008339,
+          "latitude": 29.9152,
+          "depthKm": 0
+        },
+        {
+          "longitude": 53.011616,
+          "latitude": 29.9146,
+          "depthKm": 0.689
+        },
+        {
+          "longitude": 53.021449,
+          "latitude": 29.9127,
+          "depthKm": 1.378
+        },
+        {
+          "longitude": 53.037836,
+          "latitude": 29.9095,
+          "depthKm": 2.066
+        },
+        {
+          "longitude": 53.060777,
+          "latitude": 29.9052,
+          "depthKm": 2.755
+        },
+        {
+          "longitude": 53.090274,
+          "latitude": 29.8995,
+          "depthKm": 3.444
+        },
+        {
+          "longitude": 53.126325,
+          "latitude": 29.8926,
+          "depthKm": 4.133
+        },
+        {
+          "longitude": 53.168931,
+          "latitude": 29.8844,
+          "depthKm": 4.821
+        },
+        {
+          "longitude": 53.218092,
+          "latitude": 29.875,
+          "depthKm": 5.51
+        }
+      ],
+      "intervals": [
+        {
+          "id": "bh-13-int-01",
+          "fromKm": 0,
+          "toKm": 0.902,
+          "lithology": "Gabbro",
+          "temperatureC": 34.9,
+          "porosityPct": 15.8,
+          "conductivityWmK": 2.84,
+          "sample": "Zagros Fold Belt log",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-13-int-02",
+          "fromKm": 0.902,
+          "toKm": 1.946,
+          "lithology": "Serpentinite",
+          "temperatureC": 67.8,
+          "porosityPct": 18.1,
+          "conductivityWmK": 2.62,
+          "sample": "Zagros Fold Belt core",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-13-int-03",
+          "fromKm": 1.946,
+          "toKm": 2.602,
+          "lithology": "Metasediment",
+          "temperatureC": 101.1,
+          "porosityPct": 15.8,
+          "conductivityWmK": 2.93,
+          "sample": "Zagros Fold Belt thin-section",
+          "qualityFlag": "A-"
+        },
+        {
+          "id": "bh-13-int-04",
+          "fromKm": 2.602,
+          "toKm": 3.241,
+          "lithology": "Peridotite",
+          "temperatureC": 109.3,
+          "porosityPct": 14,
+          "conductivityWmK": 4.85,
+          "sample": "Zagros Fold Belt core",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-13-int-05",
+          "fromKm": 3.241,
+          "toKm": 3.982,
+          "lithology": "Basalt",
+          "temperatureC": 124.5,
+          "porosityPct": 16.7,
+          "conductivityWmK": 3.86,
+          "sample": "Zagros Fold Belt core",
+          "qualityFlag": "C"
+        },
+        {
+          "id": "bh-13-int-06",
+          "fromKm": 3.982,
+          "toKm": 5.51,
+          "lithology": "Granodiorite",
+          "temperatureC": 206,
+          "porosityPct": 11.3,
+          "conductivityWmK": 4.99,
+          "sample": "Zagros Fold Belt cuttings",
+          "qualityFlag": "C"
+        }
+      ]
+    },
+    {
+      "id": "BH-14",
+      "name": "Kermadec Arc B",
+      "region": "Kermadec Arc",
+      "deviated": true,
+      "collar": {
+        "longitude": -175.492207,
+        "latitude": -31.5182
+      },
+      "maxDepthKm": 11.79,
+      "path": [
+        {
+          "longitude": -175.492207,
+          "latitude": -31.5182,
+          "depthKm": 0
+        },
+        {
+          "longitude": -175.496397,
+          "latitude": -31.5213,
+          "depthKm": 1.474
+        },
+        {
+          "longitude": -175.508965,
+          "latitude": -31.5305,
+          "depthKm": 2.948
+        },
+        {
+          "longitude": -175.529913,
+          "latitude": -31.546,
+          "depthKm": 4.421
+        },
+        {
+          "longitude": -175.559239,
+          "latitude": -31.5675,
+          "depthKm": 5.895
+        },
+        {
+          "longitude": -175.596945,
+          "latitude": -31.5953,
+          "depthKm": 7.369
+        },
+        {
+          "longitude": -175.64303,
+          "latitude": -31.6292,
+          "depthKm": 8.843
+        },
+        {
+          "longitude": -175.697494,
+          "latitude": -31.6693,
+          "depthKm": 10.316
+        },
+        {
+          "longitude": -175.760336,
+          "latitude": -31.7156,
+          "depthKm": 11.79
+        }
+      ],
+      "intervals": [
+        {
+          "id": "bh-14-int-01",
+          "fromKm": 0,
+          "toKm": 2.192,
+          "lithology": "Serpentinite",
+          "temperatureC": 48.4,
+          "porosityPct": 19.5,
+          "conductivityWmK": 3.77,
+          "sample": "Kermadec Arc cuttings",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-14-int-02",
+          "fromKm": 2.192,
+          "toKm": 3.09,
+          "lithology": "Eclogite",
+          "temperatureC": 112.9,
+          "porosityPct": 15.4,
+          "conductivityWmK": 3.22,
+          "sample": "Kermadec Arc cuttings",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-14-int-03",
+          "fromKm": 3.09,
+          "toKm": 3.754,
+          "lithology": "Gabbro",
+          "temperatureC": 106.7,
+          "porosityPct": 14,
+          "conductivityWmK": 4.5,
+          "sample": "Kermadec Arc core",
+          "qualityFlag": "C"
+        },
+        {
+          "id": "bh-14-int-04",
+          "fromKm": 3.754,
+          "toKm": 4.511,
+          "lithology": "Serpentinite",
+          "temperatureC": 120.8,
+          "porosityPct": 12.3,
+          "conductivityWmK": 2.32,
+          "sample": "Kermadec Arc thin-section",
+          "qualityFlag": "A-"
+        },
+        {
+          "id": "bh-14-int-05",
+          "fromKm": 4.511,
+          "toKm": 5.746,
+          "lithology": "Gabbro",
+          "temperatureC": 186.2,
+          "porosityPct": 12.8,
+          "conductivityWmK": 2.82,
+          "sample": "Kermadec Arc log",
+          "qualityFlag": "A-"
+        },
+        {
+          "id": "bh-14-int-06",
+          "fromKm": 5.746,
+          "toKm": 7.872,
+          "lithology": "Schist",
+          "temperatureC": 254.1,
+          "porosityPct": 11.3,
+          "conductivityWmK": 4.46,
+          "sample": "Kermadec Arc cuttings",
+          "qualityFlag": "A-"
+        },
+        {
+          "id": "bh-14-int-07",
+          "fromKm": 7.872,
+          "toKm": 9.833,
+          "lithology": "Gabbro",
+          "temperatureC": 287,
+          "porosityPct": 10.5,
+          "conductivityWmK": 3.58,
+          "sample": "Kermadec Arc thin-section",
+          "qualityFlag": "C"
+        },
+        {
+          "id": "bh-14-int-08",
+          "fromKm": 9.833,
+          "toKm": 10.832,
+          "lithology": "Gabbro",
+          "temperatureC": 400.4,
+          "porosityPct": 6.8,
+          "conductivityWmK": 5.17,
+          "sample": "Kermadec Arc log",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-14-int-09",
+          "fromKm": 10.832,
+          "toKm": 11.79,
+          "lithology": "Schist",
+          "temperatureC": 445.7,
+          "porosityPct": 8.5,
+          "conductivityWmK": 3.25,
+          "sample": "Kermadec Arc cuttings",
+          "qualityFlag": "B"
+        }
+      ]
+    },
+    {
+      "id": "BH-15",
+      "name": "Himalayan Foreland C",
+      "region": "Himalayan Foreland",
+      "deviated": true,
+      "collar": {
+        "longitude": 82.924133,
+        "latitude": 29.5138
+      },
+      "maxDepthKm": 5.32,
+      "path": [
+        {
+          "longitude": 82.924133,
+          "latitude": 29.5138,
+          "depthKm": 0
+        },
+        {
+          "longitude": 82.923805,
+          "latitude": 29.5154,
+          "depthKm": 0.665
+        },
+        {
+          "longitude": 82.922822,
+          "latitude": 29.5203,
+          "depthKm": 1.33
+        },
+        {
+          "longitude": 82.921183,
+          "latitude": 29.5285,
+          "depthKm": 1.995
+        },
+        {
+          "longitude": 82.918889,
+          "latitude": 29.5399,
+          "depthKm": 2.66
+        },
+        {
+          "longitude": 82.915939,
+          "latitude": 29.5546,
+          "depthKm": 3.325
+        },
+        {
+          "longitude": 82.912334,
+          "latitude": 29.5726,
+          "depthKm": 3.99
+        },
+        {
+          "longitude": 82.908073,
+          "latitude": 29.5938,
+          "depthKm": 4.655
+        },
+        {
+          "longitude": 82.903156,
+          "latitude": 29.6183,
+          "depthKm": 5.32
+        }
+      ],
+      "intervals": [
+        {
+          "id": "bh-15-int-01",
+          "fromKm": 0,
+          "toKm": 2.181,
+          "lithology": "Metasediment",
+          "temperatureC": 60.7,
+          "porosityPct": 19.6,
+          "conductivityWmK": 2.37,
+          "sample": "Himalayan Foreland log",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-15-int-02",
+          "fromKm": 2.181,
+          "toKm": 3.015,
+          "lithology": "Metasediment",
+          "temperatureC": 85.6,
+          "porosityPct": 16.6,
+          "conductivityWmK": 2.41,
+          "sample": "Himalayan Foreland log",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-15-int-03",
+          "fromKm": 3.015,
+          "toKm": 4.722,
+          "lithology": "Metasediment",
+          "temperatureC": 130.1,
+          "porosityPct": 13.6,
+          "conductivityWmK": 5.2,
+          "sample": "Himalayan Foreland thin-section",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-15-int-04",
+          "fromKm": 4.722,
+          "toKm": 5.193,
+          "lithology": "Gabbro",
+          "temperatureC": 153.1,
+          "porosityPct": 12.3,
+          "conductivityWmK": 3.37,
+          "sample": "Himalayan Foreland core",
+          "qualityFlag": "A-"
+        },
+        {
+          "id": "bh-15-int-05",
+          "fromKm": 5.193,
+          "toKm": 5.32,
+          "lithology": "Gabbro",
+          "temperatureC": 226,
+          "porosityPct": 11.6,
+          "conductivityWmK": 4.77,
+          "sample": "Himalayan Foreland thin-section",
+          "qualityFlag": "C"
+        }
+      ]
+    },
+    {
+      "id": "BH-16",
+      "name": "Caribbean Transform A",
+      "region": "Caribbean Transform",
+      "deviated": true,
+      "collar": {
+        "longitude": -71.868698,
+        "latitude": 20.121
+      },
+      "maxDepthKm": 11.03,
+      "path": [
+        {
+          "longitude": -71.868698,
+          "latitude": 20.121,
+          "depthKm": 0
+        },
+        {
+          "longitude": -71.867961,
+          "latitude": 20.1179,
+          "depthKm": 1.379
+        },
+        {
+          "longitude": -71.865752,
+          "latitude": 20.1086,
+          "depthKm": 2.758
+        },
+        {
+          "longitude": -71.862069,
+          "latitude": 20.0932,
+          "depthKm": 4.136
+        },
+        {
+          "longitude": -71.856913,
+          "latitude": 20.0715,
+          "depthKm": 5.515
+        },
+        {
+          "longitude": -71.850284,
+          "latitude": 20.0437,
+          "depthKm": 6.894
+        },
+        {
+          "longitude": -71.842182,
+          "latitude": 20.0097,
+          "depthKm": 8.272
+        },
+        {
+          "longitude": -71.832607,
+          "latitude": 19.9695,
+          "depthKm": 9.651
+        },
+        {
+          "longitude": -71.821558,
+          "latitude": 19.9231,
+          "depthKm": 11.03
+        }
+      ],
+      "intervals": [
+        {
+          "id": "bh-16-int-01",
+          "fromKm": 0,
+          "toKm": 0.899,
+          "lithology": "Basalt",
+          "temperatureC": 31.4,
+          "porosityPct": 20.2,
+          "conductivityWmK": 3.69,
+          "sample": "Caribbean Transform log",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-16-int-02",
+          "fromKm": 0.899,
+          "toKm": 2.541,
+          "lithology": "Serpentinite",
+          "temperatureC": 84.5,
+          "porosityPct": 19.1,
+          "conductivityWmK": 3.62,
+          "sample": "Caribbean Transform core",
+          "qualityFlag": "C"
+        },
+        {
+          "id": "bh-16-int-03",
+          "fromKm": 2.541,
+          "toKm": 3.824,
+          "lithology": "Gabbro",
+          "temperatureC": 123.2,
+          "porosityPct": 16.1,
+          "conductivityWmK": 5.19,
+          "sample": "Caribbean Transform log",
+          "qualityFlag": "A-"
+        },
+        {
+          "id": "bh-16-int-04",
+          "fromKm": 3.824,
+          "toKm": 5.662,
+          "lithology": "Eclogite",
+          "temperatureC": 158.9,
+          "porosityPct": 13.3,
+          "conductivityWmK": 3.81,
+          "sample": "Caribbean Transform core",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-16-int-05",
+          "fromKm": 5.662,
+          "toKm": 6.16,
+          "lithology": "Serpentinite",
+          "temperatureC": 237.6,
+          "porosityPct": 12.5,
+          "conductivityWmK": 3.93,
+          "sample": "Caribbean Transform thin-section",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-16-int-06",
+          "fromKm": 6.16,
+          "toKm": 7.01,
+          "lithology": "Metasediment",
+          "temperatureC": 282.6,
+          "porosityPct": 14.3,
+          "conductivityWmK": 2.86,
+          "sample": "Caribbean Transform thin-section",
+          "qualityFlag": "C"
+        },
+        {
+          "id": "bh-16-int-07",
+          "fromKm": 7.01,
+          "toKm": 8.042,
+          "lithology": "Gabbro",
+          "temperatureC": 202.3,
+          "porosityPct": 12.2,
+          "conductivityWmK": 2.99,
+          "sample": "Caribbean Transform thin-section",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-16-int-08",
+          "fromKm": 8.042,
+          "toKm": 9.387,
+          "lithology": "Basalt",
+          "temperatureC": 261.8,
+          "porosityPct": 7.7,
+          "conductivityWmK": 4.02,
+          "sample": "Caribbean Transform cuttings",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-16-int-09",
+          "fromKm": 9.387,
+          "toKm": 11.03,
+          "lithology": "Eclogite",
+          "temperatureC": 296.6,
+          "porosityPct": 9.2,
+          "conductivityWmK": 5.13,
+          "sample": "Caribbean Transform log",
+          "qualityFlag": "A-"
+        }
+      ]
+    },
+    {
+      "id": "BH-17",
+      "name": "Atacama Shear B",
+      "region": "Atacama Shear",
+      "deviated": false,
+      "collar": {
+        "longitude": -70.587468,
+        "latitude": -21.5816
+      },
+      "maxDepthKm": 4.83,
+      "path": [
+        {
+          "longitude": -70.587468,
+          "latitude": -21.5816,
+          "depthKm": 0
+        },
+        {
+          "longitude": -70.587639,
+          "latitude": -21.5819,
+          "depthKm": 0.604
+        },
+        {
+          "longitude": -70.588154,
+          "latitude": -21.5826,
+          "depthKm": 1.208
+        },
+        {
+          "longitude": -70.589011,
+          "latitude": -21.5839,
+          "depthKm": 1.811
+        },
+        {
+          "longitude": -70.59021,
+          "latitude": -21.5857,
+          "depthKm": 2.415
+        },
+        {
+          "longitude": -70.591753,
+          "latitude": -21.588,
+          "depthKm": 3.019
+        },
+        {
+          "longitude": -70.593639,
+          "latitude": -21.5909,
+          "depthKm": 3.623
+        },
+        {
+          "longitude": -70.595867,
+          "latitude": -21.5942,
+          "depthKm": 4.226
+        },
+        {
+          "longitude": -70.598438,
+          "latitude": -21.5981,
+          "depthKm": 4.83
+        }
+      ],
+      "intervals": [
+        {
+          "id": "bh-17-int-01",
+          "fromKm": 0,
+          "toKm": 1.744,
+          "lithology": "Granodiorite",
+          "temperatureC": 48.7,
+          "porosityPct": 15.6,
+          "conductivityWmK": 4.38,
+          "sample": "Atacama Shear cuttings",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-17-int-02",
+          "fromKm": 1.744,
+          "toKm": 3.142,
+          "lithology": "Basalt",
+          "temperatureC": 95.2,
+          "porosityPct": 13.4,
+          "conductivityWmK": 5.2,
+          "sample": "Atacama Shear thin-section",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-17-int-03",
+          "fromKm": 3.142,
+          "toKm": 4.475,
+          "lithology": "Granodiorite",
+          "temperatureC": 119.3,
+          "porosityPct": 14,
+          "conductivityWmK": 5.18,
+          "sample": "Atacama Shear core",
+          "qualityFlag": "C"
+        },
+        {
+          "id": "bh-17-int-04",
+          "fromKm": 4.475,
+          "toKm": 4.83,
+          "lithology": "Metasediment",
+          "temperatureC": 145.3,
+          "porosityPct": 14.8,
+          "conductivityWmK": 4.19,
+          "sample": "Atacama Shear core",
+          "qualityFlag": "B"
+        }
+      ]
+    },
+    {
+      "id": "BH-18",
+      "name": "Iceland Ridge C",
+      "region": "Iceland Ridge",
+      "deviated": true,
+      "collar": {
+        "longitude": -17.32164,
+        "latitude": 63.139
+      },
+      "maxDepthKm": 5.21,
+      "path": [
+        {
+          "longitude": -17.32164,
+          "latitude": 63.139,
+          "depthKm": 0
+        },
+        {
+          "longitude": -17.318435,
+          "latitude": 63.1437,
+          "depthKm": 0.651
+        },
+        {
+          "longitude": -17.308821,
+          "latitude": 63.1578,
+          "depthKm": 1.303
+        },
+        {
+          "longitude": -17.292797,
+          "latitude": 63.1812,
+          "depthKm": 1.954
+        },
+        {
+          "longitude": -17.270363,
+          "latitude": 63.214,
+          "depthKm": 2.605
+        },
+        {
+          "longitude": -17.24152,
+          "latitude": 63.2563,
+          "depthKm": 3.256
+        },
+        {
+          "longitude": -17.206267,
+          "latitude": 63.3078,
+          "depthKm": 3.907
+        },
+        {
+          "longitude": -17.164604,
+          "latitude": 63.3688,
+          "depthKm": 4.559
+        },
+        {
+          "longitude": -17.116532,
+          "latitude": 63.4392,
+          "depthKm": 5.21
+        }
+      ],
+      "intervals": [
+        {
+          "id": "bh-18-int-01",
+          "fromKm": 0,
+          "toKm": 0.662,
+          "lithology": "Granodiorite",
+          "temperatureC": 28,
+          "porosityPct": 17.1,
+          "conductivityWmK": 5.31,
+          "sample": "Iceland Ridge log",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-18-int-02",
+          "fromKm": 0.662,
+          "toKm": 1.759,
+          "lithology": "Schist",
+          "temperatureC": 50.6,
+          "porosityPct": 19.6,
+          "conductivityWmK": 2.47,
+          "sample": "Iceland Ridge log",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-18-int-03",
+          "fromKm": 1.759,
+          "toKm": 2.421,
+          "lithology": "Eclogite",
+          "temperatureC": 95.7,
+          "porosityPct": 15.8,
+          "conductivityWmK": 3.02,
+          "sample": "Iceland Ridge log",
+          "qualityFlag": "A-"
+        },
+        {
+          "id": "bh-18-int-04",
+          "fromKm": 2.421,
+          "toKm": 3.349,
+          "lithology": "Gabbro",
+          "temperatureC": 127.4,
+          "porosityPct": 16.8,
+          "conductivityWmK": 2.89,
+          "sample": "Iceland Ridge log",
+          "qualityFlag": "A-"
+        },
+        {
+          "id": "bh-18-int-05",
+          "fromKm": 3.349,
+          "toKm": 3.956,
+          "lithology": "Basalt",
+          "temperatureC": 105.9,
+          "porosityPct": 13.9,
+          "conductivityWmK": 2.49,
+          "sample": "Iceland Ridge thin-section",
+          "qualityFlag": "C"
+        },
+        {
+          "id": "bh-18-int-06",
+          "fromKm": 3.956,
+          "toKm": 5.21,
+          "lithology": "Peridotite",
+          "temperatureC": 192.3,
+          "porosityPct": 10.4,
+          "conductivityWmK": 4.64,
+          "sample": "Iceland Ridge cuttings",
+          "qualityFlag": "B"
+        }
+      ]
+    },
+    {
+      "id": "BH-19",
+      "name": "Cascadia Forearc A",
+      "region": "Cascadia Forearc",
+      "deviated": false,
+      "collar": {
+        "longitude": -122.672432,
+        "latitude": 46.4962
+      },
+      "maxDepthKm": 13.08,
+      "path": [
+        {
+          "longitude": -122.672432,
+          "latitude": 46.4962,
+          "depthKm": 0
+        },
+        {
+          "longitude": -122.672726,
+          "latitude": 46.4958,
+          "depthKm": 1.635
+        },
+        {
+          "longitude": -122.673609,
+          "latitude": 46.4945,
+          "depthKm": 3.27
+        },
+        {
+          "longitude": -122.67508,
+          "latitude": 46.4923,
+          "depthKm": 4.905
+        },
+        {
+          "longitude": -122.67714,
+          "latitude": 46.4893,
+          "depthKm": 6.54
+        },
+        {
+          "longitude": -122.679789,
+          "latitude": 46.4854,
+          "depthKm": 8.175
+        },
+        {
+          "longitude": -122.683026,
+          "latitude": 46.4806,
+          "depthKm": 9.81
+        },
+        {
+          "longitude": -122.686851,
+          "latitude": 46.475,
+          "depthKm": 11.445
+        },
+        {
+          "longitude": -122.691265,
+          "latitude": 46.4685,
+          "depthKm": 13.08
+        }
+      ],
+      "intervals": [
+        {
+          "id": "bh-19-int-01",
+          "fromKm": 0,
+          "toKm": 0.489,
+          "lithology": "Peridotite",
+          "temperatureC": 24.1,
+          "porosityPct": 18.4,
+          "conductivityWmK": 2.74,
+          "sample": "Cascadia Forearc thin-section",
+          "qualityFlag": "C"
+        },
+        {
+          "id": "bh-19-int-02",
+          "fromKm": 0.489,
+          "toKm": 1.609,
+          "lithology": "Serpentinite",
+          "temperatureC": 48.1,
+          "porosityPct": 16.4,
+          "conductivityWmK": 2.42,
+          "sample": "Cascadia Forearc core",
+          "qualityFlag": "A-"
+        },
+        {
+          "id": "bh-19-int-03",
+          "fromKm": 1.609,
+          "toKm": 2.456,
+          "lithology": "Gabbro",
+          "temperatureC": 86.3,
+          "porosityPct": 16.1,
+          "conductivityWmK": 3.29,
+          "sample": "Cascadia Forearc log",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-19-int-04",
+          "fromKm": 2.456,
+          "toKm": 4.073,
+          "lithology": "Basalt",
+          "temperatureC": 138.8,
+          "porosityPct": 14.9,
+          "conductivityWmK": 3.43,
+          "sample": "Cascadia Forearc thin-section",
+          "qualityFlag": "C"
+        },
+        {
+          "id": "bh-19-int-05",
+          "fromKm": 4.073,
+          "toKm": 5.115,
+          "lithology": "Peridotite",
+          "temperatureC": 133.6,
+          "porosityPct": 13,
+          "conductivityWmK": 3.62,
+          "sample": "Cascadia Forearc thin-section",
+          "qualityFlag": "A-"
+        },
+        {
+          "id": "bh-19-int-06",
+          "fromKm": 5.115,
+          "toKm": 6.84,
+          "lithology": "Serpentinite",
+          "temperatureC": 257.5,
+          "porosityPct": 13.5,
+          "conductivityWmK": 3.24,
+          "sample": "Cascadia Forearc core",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-19-int-07",
+          "fromKm": 6.84,
+          "toKm": 8.624,
+          "lithology": "Gabbro",
+          "temperatureC": 207.6,
+          "porosityPct": 8.5,
+          "conductivityWmK": 2.28,
+          "sample": "Cascadia Forearc thin-section",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-19-int-08",
+          "fromKm": 8.624,
+          "toKm": 10.049,
+          "lithology": "Eclogite",
+          "temperatureC": 338.9,
+          "porosityPct": 5.7,
+          "conductivityWmK": 3.1,
+          "sample": "Cascadia Forearc thin-section",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-19-int-09",
+          "fromKm": 10.049,
+          "toKm": 11.225,
+          "lithology": "Basalt",
+          "temperatureC": 348.9,
+          "porosityPct": 12.6,
+          "conductivityWmK": 4.46,
+          "sample": "Cascadia Forearc core",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-19-int-10",
+          "fromKm": 11.225,
+          "toKm": 12.395,
+          "lithology": "Serpentinite",
+          "temperatureC": 458.6,
+          "porosityPct": 1.7,
+          "conductivityWmK": 4.15,
+          "sample": "Cascadia Forearc cuttings",
+          "qualityFlag": "A-"
+        },
+        {
+          "id": "bh-19-int-11",
+          "fromKm": 12.395,
+          "toKm": 13.08,
+          "lithology": "Serpentinite",
+          "temperatureC": 453.6,
+          "porosityPct": 5.8,
+          "conductivityWmK": 2,
+          "sample": "Cascadia Forearc cuttings",
+          "qualityFlag": "A"
+        }
+      ]
+    },
+    {
+      "id": "BH-20",
+      "name": "East African Rift B",
+      "region": "East African Rift",
+      "deviated": true,
+      "collar": {
+        "longitude": 37.018992,
+        "latitude": -2.9591
+      },
+      "maxDepthKm": 10.28,
+      "path": [
+        {
+          "longitude": 37.018992,
+          "latitude": -2.9591,
+          "depthKm": 0
+        },
+        {
+          "longitude": 37.021032,
+          "latitude": -2.9589,
+          "depthKm": 1.285
+        },
+        {
+          "longitude": 37.02715,
+          "latitude": -2.9583,
+          "depthKm": 2.57
+        },
+        {
+          "longitude": 37.037348,
+          "latitude": -2.9572,
+          "depthKm": 3.855
+        },
+        {
+          "longitude": 37.051626,
+          "latitude": -2.9557,
+          "depthKm": 5.14
+        },
+        {
+          "longitude": 37.069982,
+          "latitude": -2.9538,
+          "depthKm": 6.425
+        },
+        {
+          "longitude": 37.092417,
+          "latitude": -2.9515,
+          "depthKm": 7.71
+        },
+        {
+          "longitude": 37.118932,
+          "latitude": -2.9487,
+          "depthKm": 8.995
+        },
+        {
+          "longitude": 37.149526,
+          "latitude": -2.9455,
+          "depthKm": 10.28
+        }
+      ],
+      "intervals": [
+        {
+          "id": "bh-20-int-01",
+          "fromKm": 0,
+          "toKm": 1.077,
+          "lithology": "Gabbro",
+          "temperatureC": 33.5,
+          "porosityPct": 19.3,
+          "conductivityWmK": 3.73,
+          "sample": "East African Rift thin-section",
+          "qualityFlag": "A-"
+        },
+        {
+          "id": "bh-20-int-02",
+          "fromKm": 1.077,
+          "toKm": 1.751,
+          "lithology": "Gabbro",
+          "temperatureC": 66.1,
+          "porosityPct": 16.7,
+          "conductivityWmK": 4.54,
+          "sample": "East African Rift cuttings",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-20-int-03",
+          "fromKm": 1.751,
+          "toKm": 2.498,
+          "lithology": "Granodiorite",
+          "temperatureC": 95.8,
+          "porosityPct": 17.6,
+          "conductivityWmK": 4.44,
+          "sample": "East African Rift cuttings",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-20-int-04",
+          "fromKm": 2.498,
+          "toKm": 3.158,
+          "lithology": "Schist",
+          "temperatureC": 91.7,
+          "porosityPct": 14,
+          "conductivityWmK": 3.3,
+          "sample": "East African Rift log",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-20-int-05",
+          "fromKm": 3.158,
+          "toKm": 4.201,
+          "lithology": "Gabbro",
+          "temperatureC": 137.5,
+          "porosityPct": 12.9,
+          "conductivityWmK": 4.93,
+          "sample": "East African Rift cuttings",
+          "qualityFlag": "C"
+        },
+        {
+          "id": "bh-20-int-06",
+          "fromKm": 4.201,
+          "toKm": 5.667,
+          "lithology": "Granodiorite",
+          "temperatureC": 152,
+          "porosityPct": 12.3,
+          "conductivityWmK": 5.02,
+          "sample": "East African Rift cuttings",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-20-int-07",
+          "fromKm": 5.667,
+          "toKm": 6.306,
+          "lithology": "Metasediment",
+          "temperatureC": 222.5,
+          "porosityPct": 14.3,
+          "conductivityWmK": 3.36,
+          "sample": "East African Rift core",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-20-int-08",
+          "fromKm": 6.306,
+          "toKm": 8.447,
+          "lithology": "Eclogite",
+          "temperatureC": 199,
+          "porosityPct": 14.1,
+          "conductivityWmK": 1.87,
+          "sample": "East African Rift thin-section",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-20-int-09",
+          "fromKm": 8.447,
+          "toKm": 10.105,
+          "lithology": "Basalt",
+          "temperatureC": 312.1,
+          "porosityPct": 6,
+          "conductivityWmK": 3.15,
+          "sample": "East African Rift log",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-20-int-10",
+          "fromKm": 10.105,
+          "toKm": 10.28,
+          "lithology": "Metasediment",
+          "temperatureC": 270.4,
+          "porosityPct": 12.1,
+          "conductivityWmK": 2.22,
+          "sample": "East African Rift cuttings",
+          "qualityFlag": "A"
+        }
+      ]
+    },
+    {
+      "id": "BH-21",
+      "name": "Zagros Fold Belt C",
+      "region": "Zagros Fold Belt",
+      "deviated": true,
+      "collar": {
+        "longitude": 54.93882,
+        "latitude": 28.462
+      },
+      "maxDepthKm": 11.47,
+      "path": [
+        {
+          "longitude": 54.93882,
+          "latitude": 28.462,
+          "depthKm": 0
+        },
+        {
+          "longitude": 54.938556,
+          "latitude": 28.4632,
+          "depthKm": 1.434
+        },
+        {
+          "longitude": 54.937765,
+          "latitude": 28.4667,
+          "depthKm": 2.868
+        },
+        {
+          "longitude": 54.936445,
+          "latitude": 28.4726,
+          "depthKm": 4.301
+        },
+        {
+          "longitude": 54.934598,
+          "latitude": 28.4808,
+          "depthKm": 5.735
+        },
+        {
+          "longitude": 54.932224,
+          "latitude": 28.4913,
+          "depthKm": 7.169
+        },
+        {
+          "longitude": 54.929322,
+          "latitude": 28.5042,
+          "depthKm": 8.603
+        },
+        {
+          "longitude": 54.925892,
+          "latitude": 28.5195,
+          "depthKm": 10.036
+        },
+        {
+          "longitude": 54.921934,
+          "latitude": 28.5371,
+          "depthKm": 11.47
+        }
+      ],
+      "intervals": [
+        {
+          "id": "bh-21-int-01",
+          "fromKm": 0,
+          "toKm": 1.88,
+          "lithology": "Gabbro",
+          "temperatureC": 55,
+          "porosityPct": 17.1,
+          "conductivityWmK": 3.29,
+          "sample": "Zagros Fold Belt core",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-21-int-02",
+          "fromKm": 1.88,
+          "toKm": 3.275,
+          "lithology": "Granodiorite",
+          "temperatureC": 113.4,
+          "porosityPct": 14,
+          "conductivityWmK": 4.1,
+          "sample": "Zagros Fold Belt cuttings",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-21-int-03",
+          "fromKm": 3.275,
+          "toKm": 4.721,
+          "lithology": "Metasediment",
+          "temperatureC": 133.3,
+          "porosityPct": 15.9,
+          "conductivityWmK": 4.84,
+          "sample": "Zagros Fold Belt thin-section",
+          "qualityFlag": "C"
+        },
+        {
+          "id": "bh-21-int-04",
+          "fromKm": 4.721,
+          "toKm": 5.278,
+          "lithology": "Gabbro",
+          "temperatureC": 165.8,
+          "porosityPct": 13.6,
+          "conductivityWmK": 4.29,
+          "sample": "Zagros Fold Belt core",
+          "qualityFlag": "C"
+        },
+        {
+          "id": "bh-21-int-05",
+          "fromKm": 5.278,
+          "toKm": 6.621,
+          "lithology": "Serpentinite",
+          "temperatureC": 250.8,
+          "porosityPct": 10.8,
+          "conductivityWmK": 3.9,
+          "sample": "Zagros Fold Belt cuttings",
+          "qualityFlag": "C"
+        },
+        {
+          "id": "bh-21-int-06",
+          "fromKm": 6.621,
+          "toKm": 7.155,
+          "lithology": "Metasediment",
+          "temperatureC": 267.8,
+          "porosityPct": 11.6,
+          "conductivityWmK": 1.94,
+          "sample": "Zagros Fold Belt log",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-21-int-07",
+          "fromKm": 7.155,
+          "toKm": 8.019,
+          "lithology": "Granodiorite",
+          "temperatureC": 204.9,
+          "porosityPct": 8.2,
+          "conductivityWmK": 3.59,
+          "sample": "Zagros Fold Belt log",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-21-int-08",
+          "fromKm": 8.019,
+          "toKm": 8.909,
+          "lithology": "Metasediment",
+          "temperatureC": 225.6,
+          "porosityPct": 10.8,
+          "conductivityWmK": 3.35,
+          "sample": "Zagros Fold Belt thin-section",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-21-int-09",
+          "fromKm": 8.909,
+          "toKm": 10.859,
+          "lithology": "Granodiorite",
+          "temperatureC": 329.7,
+          "porosityPct": 9.1,
+          "conductivityWmK": 2.27,
+          "sample": "Zagros Fold Belt core",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-21-int-10",
+          "fromKm": 10.859,
+          "toKm": 11.47,
+          "lithology": "Serpentinite",
+          "temperatureC": 311.6,
+          "porosityPct": 11.3,
+          "conductivityWmK": 2.63,
+          "sample": "Zagros Fold Belt cuttings",
+          "qualityFlag": "B"
+        }
+      ]
+    },
+    {
+      "id": "BH-22",
+      "name": "Kermadec Arc A",
+      "region": "Kermadec Arc",
+      "deviated": false,
+      "collar": {
+        "longitude": -175.332222,
+        "latitude": -27.4698
+      },
+      "maxDepthKm": 12.95,
+      "path": [
+        {
+          "longitude": -175.332222,
+          "latitude": -27.4698,
+          "depthKm": 0
+        },
+        {
+          "longitude": -175.331946,
+          "latitude": -27.4702,
+          "depthKm": 1.619
+        },
+        {
+          "longitude": -175.33112,
+          "latitude": -27.4713,
+          "depthKm": 3.238
+        },
+        {
+          "longitude": -175.329742,
+          "latitude": -27.4731,
+          "depthKm": 4.856
+        },
+        {
+          "longitude": -175.327813,
+          "latitude": -27.4756,
+          "depthKm": 6.475
+        },
+        {
+          "longitude": -175.325333,
+          "latitude": -27.4789,
+          "depthKm": 8.094
+        },
+        {
+          "longitude": -175.322301,
+          "latitude": -27.4829,
+          "depthKm": 9.712
+        },
+        {
+          "longitude": -175.318719,
+          "latitude": -27.4876,
+          "depthKm": 11.331
+        },
+        {
+          "longitude": -175.314585,
+          "latitude": -27.4931,
+          "depthKm": 12.95
+        }
+      ],
+      "intervals": [
+        {
+          "id": "bh-22-int-01",
+          "fromKm": 0,
+          "toKm": 0.803,
+          "lithology": "Peridotite",
+          "temperatureC": 28.3,
+          "porosityPct": 17.7,
+          "conductivityWmK": 3.75,
+          "sample": "Kermadec Arc core",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-22-int-02",
+          "fromKm": 0.803,
+          "toKm": 2.007,
+          "lithology": "Granodiorite",
+          "temperatureC": 54.6,
+          "porosityPct": 16.3,
+          "conductivityWmK": 4.76,
+          "sample": "Kermadec Arc log",
+          "qualityFlag": "A-"
+        },
+        {
+          "id": "bh-22-int-03",
+          "fromKm": 2.007,
+          "toKm": 3.021,
+          "lithology": "Gabbro",
+          "temperatureC": 98.2,
+          "porosityPct": 15.9,
+          "conductivityWmK": 5.28,
+          "sample": "Kermadec Arc thin-section",
+          "qualityFlag": "A-"
+        },
+        {
+          "id": "bh-22-int-04",
+          "fromKm": 3.021,
+          "toKm": 5.132,
+          "lithology": "Basalt",
+          "temperatureC": 124.4,
+          "porosityPct": 13.4,
+          "conductivityWmK": 3.22,
+          "sample": "Kermadec Arc core",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-22-int-05",
+          "fromKm": 5.132,
+          "toKm": 7.12,
+          "lithology": "Granodiorite",
+          "temperatureC": 250.5,
+          "porosityPct": 11.9,
+          "conductivityWmK": 2.69,
+          "sample": "Kermadec Arc core",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-22-int-06",
+          "fromKm": 7.12,
+          "toKm": 8.106,
+          "lithology": "Gabbro",
+          "temperatureC": 215.3,
+          "porosityPct": 9.8,
+          "conductivityWmK": 4.12,
+          "sample": "Kermadec Arc cuttings",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-22-int-07",
+          "fromKm": 8.106,
+          "toKm": 9.071,
+          "lithology": "Peridotite",
+          "temperatureC": 291.6,
+          "porosityPct": 10.4,
+          "conductivityWmK": 3.98,
+          "sample": "Kermadec Arc core",
+          "qualityFlag": "A-"
+        },
+        {
+          "id": "bh-22-int-08",
+          "fromKm": 9.071,
+          "toKm": 9.926,
+          "lithology": "Gabbro",
+          "temperatureC": 298.2,
+          "porosityPct": 8.5,
+          "conductivityWmK": 3.44,
+          "sample": "Kermadec Arc log",
+          "qualityFlag": "A-"
+        },
+        {
+          "id": "bh-22-int-09",
+          "fromKm": 9.926,
+          "toKm": 11.6,
+          "lithology": "Granodiorite",
+          "temperatureC": 414.2,
+          "porosityPct": 11.6,
+          "conductivityWmK": 2.69,
+          "sample": "Kermadec Arc core",
+          "qualityFlag": "A-"
+        },
+        {
+          "id": "bh-22-int-10",
+          "fromKm": 11.6,
+          "toKm": 12.873,
+          "lithology": "Eclogite",
+          "temperatureC": 361.8,
+          "porosityPct": 5.5,
+          "conductivityWmK": 5.36,
+          "sample": "Kermadec Arc core",
+          "qualityFlag": "C"
+        },
+        {
+          "id": "bh-22-int-11",
+          "fromKm": 12.873,
+          "toKm": 12.95,
+          "lithology": "Gabbro",
+          "temperatureC": 482.5,
+          "porosityPct": 7.2,
+          "conductivityWmK": 4.29,
+          "sample": "Kermadec Arc cuttings",
+          "qualityFlag": "A-"
+        }
+      ]
+    },
+    {
+      "id": "BH-23",
+      "name": "Himalayan Foreland B",
+      "region": "Himalayan Foreland",
+      "deviated": true,
+      "collar": {
+        "longitude": 81.962808,
+        "latitude": 29.1648
+      },
+      "maxDepthKm": 11.72,
+      "path": [
+        {
+          "longitude": 81.962808,
+          "latitude": 29.1648,
+          "depthKm": 0
+        },
+        {
+          "longitude": 81.961359,
+          "latitude": 29.1648,
+          "depthKm": 1.465
+        },
+        {
+          "longitude": 81.957011,
+          "latitude": 29.1646,
+          "depthKm": 2.93
+        },
+        {
+          "longitude": 81.949766,
+          "latitude": 29.1644,
+          "depthKm": 4.395
+        },
+        {
+          "longitude": 81.939622,
+          "latitude": 29.1642,
+          "depthKm": 5.86
+        },
+        {
+          "longitude": 81.92658,
+          "latitude": 29.1638,
+          "depthKm": 7.325
+        },
+        {
+          "longitude": 81.910639,
+          "latitude": 29.1633,
+          "depthKm": 8.79
+        },
+        {
+          "longitude": 81.891801,
+          "latitude": 29.1628,
+          "depthKm": 10.255
+        },
+        {
+          "longitude": 81.870064,
+          "latitude": 29.1622,
+          "depthKm": 11.72
+        }
+      ],
+      "intervals": [
+        {
+          "id": "bh-23-int-01",
+          "fromKm": 0,
+          "toKm": 1.156,
+          "lithology": "Gabbro",
+          "temperatureC": 36,
+          "porosityPct": 16.1,
+          "conductivityWmK": 2.81,
+          "sample": "Himalayan Foreland thin-section",
+          "qualityFlag": "C"
+        },
+        {
+          "id": "bh-23-int-02",
+          "fromKm": 1.156,
+          "toKm": 1.893,
+          "lithology": "Serpentinite",
+          "temperatureC": 78,
+          "porosityPct": 16,
+          "conductivityWmK": 3.2,
+          "sample": "Himalayan Foreland cuttings",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-23-int-03",
+          "fromKm": 1.893,
+          "toKm": 2.423,
+          "lithology": "Granodiorite",
+          "temperatureC": 84.7,
+          "porosityPct": 14.4,
+          "conductivityWmK": 3.81,
+          "sample": "Himalayan Foreland thin-section",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-23-int-04",
+          "fromKm": 2.423,
+          "toKm": 2.884,
+          "lithology": "Peridotite",
+          "temperatureC": 86.2,
+          "porosityPct": 16.3,
+          "conductivityWmK": 2.2,
+          "sample": "Himalayan Foreland thin-section",
+          "qualityFlag": "A-"
+        },
+        {
+          "id": "bh-23-int-05",
+          "fromKm": 2.884,
+          "toKm": 4.49,
+          "lithology": "Metasediment",
+          "temperatureC": 156.6,
+          "porosityPct": 15.7,
+          "conductivityWmK": 1.97,
+          "sample": "Himalayan Foreland thin-section",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-23-int-06",
+          "fromKm": 4.49,
+          "toKm": 5.662,
+          "lithology": "Schist",
+          "temperatureC": 142.8,
+          "porosityPct": 12.4,
+          "conductivityWmK": 2.87,
+          "sample": "Himalayan Foreland log",
+          "qualityFlag": "C"
+        },
+        {
+          "id": "bh-23-int-07",
+          "fromKm": 5.662,
+          "toKm": 6.631,
+          "lithology": "Schist",
+          "temperatureC": 241.2,
+          "porosityPct": 9.3,
+          "conductivityWmK": 3.38,
+          "sample": "Himalayan Foreland thin-section",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-23-int-08",
+          "fromKm": 6.631,
+          "toKm": 7.092,
+          "lithology": "Basalt",
+          "temperatureC": 189.5,
+          "porosityPct": 10.8,
+          "conductivityWmK": 4.71,
+          "sample": "Himalayan Foreland log",
+          "qualityFlag": "A-"
+        },
+        {
+          "id": "bh-23-int-09",
+          "fromKm": 7.092,
+          "toKm": 8.136,
+          "lithology": "Metasediment",
+          "temperatureC": 317.5,
+          "porosityPct": 8,
+          "conductivityWmK": 2.64,
+          "sample": "Himalayan Foreland core",
+          "qualityFlag": "A-"
+        },
+        {
+          "id": "bh-23-int-10",
+          "fromKm": 8.136,
+          "toKm": 9.141,
+          "lithology": "Metasediment",
+          "temperatureC": 300.9,
+          "porosityPct": 10.7,
+          "conductivityWmK": 4.4,
+          "sample": "Himalayan Foreland log",
+          "qualityFlag": "C"
+        },
+        {
+          "id": "bh-23-int-11",
+          "fromKm": 9.141,
+          "toKm": 10.932,
+          "lithology": "Basalt",
+          "temperatureC": 364,
+          "porosityPct": 6,
+          "conductivityWmK": 4.63,
+          "sample": "Himalayan Foreland cuttings",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-23-int-12",
+          "fromKm": 10.932,
+          "toKm": 11.549,
+          "lithology": "Gabbro",
+          "temperatureC": 326,
+          "porosityPct": 4.9,
+          "conductivityWmK": 2.2,
+          "sample": "Himalayan Foreland thin-section",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-23-int-13",
+          "fromKm": 11.549,
+          "toKm": 11.72,
+          "lithology": "Schist",
+          "temperatureC": 459,
+          "porosityPct": 4.4,
+          "conductivityWmK": 3.63,
+          "sample": "Himalayan Foreland cuttings",
+          "qualityFlag": "C"
+        }
+      ]
+    },
+    {
+      "id": "BH-24",
+      "name": "Caribbean Transform C",
+      "region": "Caribbean Transform",
+      "deviated": true,
+      "collar": {
+        "longitude": -74.37587,
+        "latitude": 17.7654
+      },
+      "maxDepthKm": 10.69,
+      "path": [
+        {
+          "longitude": -74.37587,
+          "latitude": 17.7654,
+          "depthKm": 0
+        },
+        {
+          "longitude": -74.374622,
+          "latitude": 17.7613,
+          "depthKm": 1.336
+        },
+        {
+          "longitude": -74.370878,
+          "latitude": 17.7488,
+          "depthKm": 2.673
+        },
+        {
+          "longitude": -74.364638,
+          "latitude": 17.7281,
+          "depthKm": 4.009
+        },
+        {
+          "longitude": -74.355901,
+          "latitude": 17.6991,
+          "depthKm": 5.345
+        },
+        {
+          "longitude": -74.344669,
+          "latitude": 17.6619,
+          "depthKm": 6.681
+        },
+        {
+          "longitude": -74.330941,
+          "latitude": 17.6163,
+          "depthKm": 8.018
+        },
+        {
+          "longitude": -74.314716,
+          "latitude": 17.5625,
+          "depthKm": 9.354
+        },
+        {
+          "longitude": -74.295996,
+          "latitude": 17.5003,
+          "depthKm": 10.69
+        }
+      ],
+      "intervals": [
+        {
+          "id": "bh-24-int-01",
+          "fromKm": 0,
+          "toKm": 1.464,
+          "lithology": "Metasediment",
+          "temperatureC": 44.6,
+          "porosityPct": 18.7,
+          "conductivityWmK": 5.23,
+          "sample": "Caribbean Transform cuttings",
+          "qualityFlag": "B"
+        },
+        {
+          "id": "bh-24-int-02",
+          "fromKm": 1.464,
+          "toKm": 2.322,
+          "lithology": "Serpentinite",
+          "temperatureC": 72.3,
+          "porosityPct": 18,
+          "conductivityWmK": 2.04,
+          "sample": "Caribbean Transform thin-section",
+          "qualityFlag": "A"
+        },
+        {
+          "id": "bh-24-int-03",
+          "fromKm": 2.322,
+          "toKm": 4.469,
+          "lithology": "Basalt",
+          "temperatureC": 115.1,
+          "porosityPct": 16.8,
+          "conductivityWmK": 3.18,
+          "sample": "Caribbean Transform thin-section",
+          "qualityFlag": "A-"
+        },
+        {
+          "id": "bh-24-int-04",
+          "fromKm": 4.469,
+          "toKm": 6.38,
+          "lithology": "Basalt",
+          "temperatureC": 221.5,
+          "porosityPct": 11.4,
+          "conductivityWmK": 2.63,
+          "sample": "Caribbean Transform log",
+          "qualityFlag": "C"
+        },
+        {
+          "id": "bh-24-int-05",
+          "fromKm": 6.38,
+          "toKm": 8.384,
+          "lithology": "Granodiorite",
+          "temperatureC": 209.7,
+          "porosityPct": 11.6,
+          "conductivityWmK": 4.06,
+          "sample": "Caribbean Transform cuttings",
+          "qualityFlag": "C"
+        },
+        {
+          "id": "bh-24-int-06",
+          "fromKm": 8.384,
+          "toKm": 9.86,
+          "lithology": "Peridotite",
+          "temperatureC": 269.7,
+          "porosityPct": 6.6,
+          "conductivityWmK": 2.74,
+          "sample": "Caribbean Transform log",
+          "qualityFlag": "C"
+        },
+        {
+          "id": "bh-24-int-07",
+          "fromKm": 9.86,
+          "toKm": 10.69,
+          "lithology": "Serpentinite",
+          "temperatureC": 350.9,
+          "porosityPct": 8.7,
+          "conductivityWmK": 2.34,
+          "sample": "Caribbean Transform cuttings",
+          "qualityFlag": "B"
+        }
+      ]
+    }
+  ]
+}
